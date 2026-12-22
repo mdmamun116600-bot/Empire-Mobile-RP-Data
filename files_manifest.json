@@ -1,8 +1,8 @@
 {
   "version": "files-v2",
   "base_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/",
-  "total_files": 461,
-  "total_bytes": 1897548994,
+  "total_files": 664,
+  "total_bytes": 1916590054,
   "files": [
     {
       "path": "Adjustable.cfg",
@@ -1781,6 +1781,14 @@
       "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__colorcycle.dat"
     },
     {
+      "path": "SAMP/death/death_monkey.rgba",
+      "size": 4194304,
+      "sha256": "ec02ea6bbeeae7c9642f567900bbec02523ee3c638ec06f14fcdcc69776294c3",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__death__death_monkey.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1034193
+    },
+    {
       "path": "SAMP/fonts/Arial Bold.ttf",
       "size": 352224,
       "sha256": "df70597f0bdf49da3af270138f8a34396e4f5618c671a1db3480e626f38aaece",
@@ -1853,6 +1861,1588 @@
       "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__main.txt"
     },
     {
+      "path": "SAMP/music/loading_bg.opus",
+      "size": 2856919,
+      "sha256": "ea78b7de8d9e94887d9532b33bd1dfce6c2f46d58a7df7537c0a7e5400f3aa9c",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__music__loading_bg.opus"
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_1.rgba",
+      "size": 4096,
+      "sha256": "8ddd92265fc98fca27ef9f297b500d18617a064552c0fdbfc29374faf87c5785",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_1.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1209
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_10.rgba",
+      "size": 4096,
+      "sha256": "e199b07d2341035a6c0f234cd56216f4ae41da312d80d7652a9f12a82a4c1277",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_10.rgba.zst",
+      "compression": "zstd",
+      "download_size": 928
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_100.rgba",
+      "size": 4096,
+      "sha256": "de0eea7f64d0335bf8991e4c3e8a7c0dc51d7c8d1b58d3c5bb64e47fac2b58cb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_100.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1064
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_101.rgba",
+      "size": 4096,
+      "sha256": "f6746f11b2dddeea765938d925ff85f24b5c79a6dcdece6264fde84fa9070d8d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_101.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1035
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_102.rgba",
+      "size": 4096,
+      "sha256": "a2ced9df76b7d4967c3ba783d660b23262aa5f439b16fd9accc0c3215c487097",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_102.rgba.zst",
+      "compression": "zstd",
+      "download_size": 530
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_103.rgba",
+      "size": 4096,
+      "sha256": "fb127af30485f621a2470904a54ce5994acf305a605b10636e6730ad19fd39ff",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_103.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1081
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_104.rgba",
+      "size": 4096,
+      "sha256": "7fe935cc82af7a659d96a0fe3517426ae1d73271c2af18eb71e48868c863c2e3",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_104.rgba.zst",
+      "compression": "zstd",
+      "download_size": 594
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_105.rgba",
+      "size": 4096,
+      "sha256": "3f7d8357cc35ce43745981d8d6059244f8d759c2a26e807260056512bccd00c9",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_105.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1117
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_106.rgba",
+      "size": 4096,
+      "sha256": "72d41a8e7fe63eb6ea235547ebdd431eda4f37f5a495c3effaf2503a52c9fe80",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_106.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1611
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_107.rgba",
+      "size": 4096,
+      "sha256": "10828296d34c7e7b65eaecf913e805eb81244ef48d2a73f517a2e5a9fb10e6fd",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_107.rgba.zst",
+      "compression": "zstd",
+      "download_size": 459
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_108.rgba",
+      "size": 4096,
+      "sha256": "d6b1b76eca2bde2425d3da30b09c304e6c30b89cea4407675a4fa3bf3e7abf42",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_108.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1012
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_109.rgba",
+      "size": 4096,
+      "sha256": "d618655a7be65143a820f7687a538240857ced0f485b4a7977f17cde840fd24e",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_109.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1492
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_11.rgba",
+      "size": 4096,
+      "sha256": "29265392c97153c7d8040f2b91a998318e5ef97e315b912488426df62621d7c0",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_11.rgba.zst",
+      "compression": "zstd",
+      "download_size": 761
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_110.rgba",
+      "size": 4096,
+      "sha256": "9705b6e1f119b4cd644faaa9fbbbf05a4abaf61ff6e987bc76765593e0295200",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_110.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1146
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_111.rgba",
+      "size": 4096,
+      "sha256": "d0157ebdf8c125b17e497434167a41a1022143a42a7495490f5e7643a2f9c557",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_111.rgba.zst",
+      "compression": "zstd",
+      "download_size": 976
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_112.rgba",
+      "size": 4096,
+      "sha256": "b41fcf927dbdcf39fc615d4fcb7eb81cb0d9dc1d97e6c07b6f72b56d23bd7e55",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_112.rgba.zst",
+      "compression": "zstd",
+      "download_size": 546
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_113.rgba",
+      "size": 4096,
+      "sha256": "7f24a08ee0a1b38f745b3627716d66a62eb4f23b00584b0f5fdba364f0bdfbe5",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_113.rgba.zst",
+      "compression": "zstd",
+      "download_size": 913
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_114.rgba",
+      "size": 4096,
+      "sha256": "6dc4cf20f1889cf25c2308cba60fd035078b48f59c5bdf63db7baa66ffb734da",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_114.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1180
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_115.rgba",
+      "size": 4096,
+      "sha256": "bc00082b46574afb0d392e01f1371e0c3252bff044b9587c8d6dac2da36b9713",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_115.rgba.zst",
+      "compression": "zstd",
+      "download_size": 938
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_116.rgba",
+      "size": 4096,
+      "sha256": "e758cbe359d38492e6f72bb56c172c440139bb4fcd8d8dae109648dabf81f2b7",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_116.rgba.zst",
+      "compression": "zstd",
+      "download_size": 909
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_117.rgba",
+      "size": 4096,
+      "sha256": "a66079e0c6d2616c9ccb4311f228e1ada4d8f37b7b04b60bcda339b6398b585e",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_117.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1078
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_118.rgba",
+      "size": 4096,
+      "sha256": "60e9d1bff2f406451333a4ce6ed2b4a40aa51685c11a6e9fa3d19f9b1daaef6c",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_118.rgba.zst",
+      "compression": "zstd",
+      "download_size": 278
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_119.rgba",
+      "size": 4096,
+      "sha256": "c145d0b3ae8e601e606acdc2381bac4742aeb9e72399763e71e7d025de7a1be0",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_119.rgba.zst",
+      "compression": "zstd",
+      "download_size": 880
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_12.rgba",
+      "size": 4096,
+      "sha256": "7d51c31e2bcf2b75e4f8ff11d83d0b3bab2247f7348257f3d70c045326811cce",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_12.rgba.zst",
+      "compression": "zstd",
+      "download_size": 729
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_120.rgba",
+      "size": 4096,
+      "sha256": "3f15e11f2cd9847e1f8dbe395fa9bcd76ceda8ddd36554b252b4066fa5a825aa",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_120.rgba.zst",
+      "compression": "zstd",
+      "download_size": 764
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_121.rgba",
+      "size": 4096,
+      "sha256": "d5353cde6bd13ed88494d083b94180f2b7e317d3310acc194a592e576cf81249",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_121.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1368
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_122.rgba",
+      "size": 4096,
+      "sha256": "2c5ca68d93006175447a85b4bbbc2e7891cef2339b5367c1f12da0a52f5c9d4f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_122.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1484
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_123.rgba",
+      "size": 4096,
+      "sha256": "d5fb5b8b0d56800fcc8f00749a0c2bc83a194e076a164519df487350d8fee759",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_123.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1037
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_124.rgba",
+      "size": 4096,
+      "sha256": "11abed8208f02d1a930a3032f00ea747bbbcac1f2e33eb6d6eec90b7593d230f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_124.rgba.zst",
+      "compression": "zstd",
+      "download_size": 463
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_125.rgba",
+      "size": 4096,
+      "sha256": "0b44c9f22ef22c4a4ab02030dccb056bbf409c21860a97f5c0293b1bb9294a35",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_125.rgba.zst",
+      "compression": "zstd",
+      "download_size": 740
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_126.rgba",
+      "size": 4096,
+      "sha256": "9d48d2c84c18156ec437f39aa005c4c21c9b773adeb8931f44bbdd74dd7c2c2b",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_126.rgba.zst",
+      "compression": "zstd",
+      "download_size": 704
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_127.rgba",
+      "size": 4096,
+      "sha256": "ed2304ca6c87c37684d2c1daaa86dfa9b40bc56968ab094e800c9273c97f36ac",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_127.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1200
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_128.rgba",
+      "size": 4096,
+      "sha256": "e8d0a87b65dd32dd2974f4fda224f0c7d93269180649d23ddca628d4b1dd0f45",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_128.rgba.zst",
+      "compression": "zstd",
+      "download_size": 497
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_129.rgba",
+      "size": 4096,
+      "sha256": "72b587d00421c81710b1fe1a8eb8d473bfef0cb8612abda53b0c94b3d29e8c87",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_129.rgba.zst",
+      "compression": "zstd",
+      "download_size": 631
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_13.rgba",
+      "size": 4096,
+      "sha256": "c3c15e1a42f1923399faf88e7b30e1547d7501decba1d0f5d8589ec1d1e7b3af",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_13.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1473
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_130.rgba",
+      "size": 4096,
+      "sha256": "d53bc1399d52510064fed25e9d4d34d547108cf6a8eec2661f6e9228280750eb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_130.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1244
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_131.rgba",
+      "size": 4096,
+      "sha256": "da861788384a156bba0987917c06e373fc5dafec5f70e8e2c81bcd24a4131500",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_131.rgba.zst",
+      "compression": "zstd",
+      "download_size": 716
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_132.rgba",
+      "size": 4096,
+      "sha256": "1c70d97417941e1ac9cea3a344d0cbec4919c27e64b13f77c4233835712c3ef8",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_132.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1838
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_133.rgba",
+      "size": 4096,
+      "sha256": "6d42ef31c911c607c49e4663bff36a139f71716e5003d2f0b52f8075a7fad489",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_133.rgba.zst",
+      "compression": "zstd",
+      "download_size": 783
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_134.rgba",
+      "size": 4096,
+      "sha256": "958e6eff3ff91a230fbb9cc583afbb49d46d93aaf8d02655499d1aece4e93a86",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_134.rgba.zst",
+      "compression": "zstd",
+      "download_size": 935
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_135.rgba",
+      "size": 4096,
+      "sha256": "7cf90116bcec30491969d577e975efbce19f2709e2316354bc27e0ddac87b9d2",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_135.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1139
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_136.rgba",
+      "size": 4096,
+      "sha256": "5940757a66ca6849810fdccae63ffa032d324f124c144735617e7c5b5f3dde6a",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_136.rgba.zst",
+      "compression": "zstd",
+      "download_size": 731
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_137.rgba",
+      "size": 4096,
+      "sha256": "23e251c5b3b04ebc26f51d364650f493147af26010ec71aa2e4c90e98b6f5946",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_137.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1156
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_138.rgba",
+      "size": 4096,
+      "sha256": "6ec18e65a1458d733a3f2c445e627ca83e45be19caca65dccd55cff9f022378b",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_138.rgba.zst",
+      "compression": "zstd",
+      "download_size": 557
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_139.rgba",
+      "size": 4096,
+      "sha256": "21ec67b81b49e6d7748ea7bb1be63212e3dbe6df0c0a9aa14239caa45ddab9ab",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_139.rgba.zst",
+      "compression": "zstd",
+      "download_size": 950
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_14.rgba",
+      "size": 4096,
+      "sha256": "44ac91861b7b0e51921b9db40f48aae3b2f1799a4c032ae46171f700e1087526",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_14.rgba.zst",
+      "compression": "zstd",
+      "download_size": 839
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_140.rgba",
+      "size": 4096,
+      "sha256": "9b8970441a8a0e74b7b16cfc1fa51541d5a1cb1ce7da20b5bca89b9c3804f7ba",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_140.rgba.zst",
+      "compression": "zstd",
+      "download_size": 706
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_141.rgba",
+      "size": 4096,
+      "sha256": "15c0e700c096f488fad2635222e69dc6a3503193638e8d34903e9f86d0b751b7",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_141.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1158
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_142.rgba",
+      "size": 4096,
+      "sha256": "e73cbad6273efbfb27502a9ae64f034f9e95c62223bccb00b3fda7dd60473c35",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_142.rgba.zst",
+      "compression": "zstd",
+      "download_size": 363
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_143.rgba",
+      "size": 4096,
+      "sha256": "726cff4daf93f1b1a9f5b44439b9ee4545d8e48d746ba21afd73ae047b1bbeaf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_143.rgba.zst",
+      "compression": "zstd",
+      "download_size": 879
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_144.rgba",
+      "size": 4096,
+      "sha256": "4639df51756927f1eccb20d68e646de706144abe918a616c4fe4a7a4ad7c383e",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_144.rgba.zst",
+      "compression": "zstd",
+      "download_size": 492
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_145.rgba",
+      "size": 4096,
+      "sha256": "88bb93082168ac7cc531f6e3ab0dbbd0a72c4647b8be90de4cfa2a40da04f0d5",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_145.rgba.zst",
+      "compression": "zstd",
+      "download_size": 778
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_146.rgba",
+      "size": 4096,
+      "sha256": "7a31c1784ac46eb7844299c02155ac86e5083b1b49077b374ebd3334cf8df288",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_146.rgba.zst",
+      "compression": "zstd",
+      "download_size": 841
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_147.rgba",
+      "size": 4096,
+      "sha256": "6042d3513dca32ba92041a35be11933da0bca01f2577558889f9977090607734",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_147.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1152
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_148.rgba",
+      "size": 4096,
+      "sha256": "03c0800cda0374a3206f13f067f2cdb64399c68fbcd96387b81e53866e8dde11",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_148.rgba.zst",
+      "compression": "zstd",
+      "download_size": 652
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_149.rgba",
+      "size": 4096,
+      "sha256": "91ccde4f52070339fbade94406171eb88b47fce6678381c40e7c45bcd99e1075",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_149.rgba.zst",
+      "compression": "zstd",
+      "download_size": 927
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_15.rgba",
+      "size": 4096,
+      "sha256": "671076164ebfd6065cbb77beed8785bcc7c136a977b6795e471c8e9c22bb8b3f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_15.rgba.zst",
+      "compression": "zstd",
+      "download_size": 818
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_150.rgba",
+      "size": 4096,
+      "sha256": "e085768c9434e9df47e9bda5e31a6fe872d74aebac2e813c0c163f2b6f8efd88",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_150.rgba.zst",
+      "compression": "zstd",
+      "download_size": 982
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_151.rgba",
+      "size": 4096,
+      "sha256": "1ceeffe3274cb2f251346bae77203482f5611f117e1ff421fb52eb994749599a",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_151.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1174
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_152.rgba",
+      "size": 4096,
+      "sha256": "4b9d72d2fded61f5223aa1c975750038c1231ad1f32fd8eb502f196309e97709",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_152.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1145
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_153.rgba",
+      "size": 4096,
+      "sha256": "eafeb0853a81b29542795e58bc575755c39c8cab57e43435fbf37c74cf15aa21",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_153.rgba.zst",
+      "compression": "zstd",
+      "download_size": 982
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_154.rgba",
+      "size": 4096,
+      "sha256": "55f99d56695a1be1e1ecc61fdcafae1f3879c147d5a0760e38f4a979f14e6f60",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_154.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1074
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_155.rgba",
+      "size": 4096,
+      "sha256": "1201a3be12d6ac18ac2ececf1e0b8ee17ceceba07e49c466017aa57bbb1604e2",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_155.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1184
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_156.rgba",
+      "size": 4096,
+      "sha256": "5f3e0447f29f554112e8252e0b311de5243a6747f99d38e7f3e5b2fec294e8b9",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_156.rgba.zst",
+      "compression": "zstd",
+      "download_size": 815
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_157.rgba",
+      "size": 4096,
+      "sha256": "8a7dcce072c6b35e1ed364075b1ff723028d950a3ee3cedfad8b34cb8d29546d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_157.rgba.zst",
+      "compression": "zstd",
+      "download_size": 964
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_158.rgba",
+      "size": 4096,
+      "sha256": "36213fce3be256e2a3bfd09616f65b218af32d8a14c998f274cfb42f77ad83bd",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_158.rgba.zst",
+      "compression": "zstd",
+      "download_size": 915
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_159.rgba",
+      "size": 4096,
+      "sha256": "6103445a79ed39a2eed2e6753e21558c89797010aa61db51de2e9ea3bd815cc5",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_159.rgba.zst",
+      "compression": "zstd",
+      "download_size": 814
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_16.rgba",
+      "size": 4096,
+      "sha256": "c1e2754f775e44dbdee846d588a5b4b7a2494c7189cb0df136c83f292f52b495",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_16.rgba.zst",
+      "compression": "zstd",
+      "download_size": 572
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_160.rgba",
+      "size": 4096,
+      "sha256": "81802d811b5f6bfeefab2f67a38981ab60be3f2f2c63866d207a1a4d64dc2dd9",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_160.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1110
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_161.rgba",
+      "size": 4096,
+      "sha256": "f4b68bf900443bef0be21127adde3a97e5abd509e602628d0e5bc4404cb5f228",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_161.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1154
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_162.rgba",
+      "size": 4096,
+      "sha256": "bed0f73c79aa671dbdc693c01c583794b91e45c7b0f41f26bd0b04d191bd9836",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_162.rgba.zst",
+      "compression": "zstd",
+      "download_size": 972
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_163.rgba",
+      "size": 4096,
+      "sha256": "22400c6e4b69fb1af4b3d56b90dd966a0062ba9fa27df2e4c6c827ac9beae7d1",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_163.rgba.zst",
+      "compression": "zstd",
+      "download_size": 764
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_164.rgba",
+      "size": 4096,
+      "sha256": "918660e8768c2c97dd1c37b93dfffef9ab299b24d4ef35cf0d590f17a9051b11",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_164.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1206
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_165.rgba",
+      "size": 4096,
+      "sha256": "4ce4f856c6f768b2b52702c8a6244bb8057fe3cc7214865d4ed4b643f3ea8644",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_165.rgba.zst",
+      "compression": "zstd",
+      "download_size": 819
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_166.rgba",
+      "size": 4096,
+      "sha256": "392b0d77b8966478430a4a41d637cdac9fde9c7b16f91b78fddc727b4c100830",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_166.rgba.zst",
+      "compression": "zstd",
+      "download_size": 641
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_167.rgba",
+      "size": 4096,
+      "sha256": "36293825aaa342d14594e703e83e0bc36bdc8fdf2a4914e51bd086ef3b7c1f67",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_167.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1228
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_168.rgba",
+      "size": 4096,
+      "sha256": "25cd94926035fa8b1ceae198ed56b8d6e473e89b76528a6a35837385b3511fb1",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_168.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1063
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_169.rgba",
+      "size": 4096,
+      "sha256": "7cbc2155d72d05cefa26c8996dfec5d4156687d7276e922294dfc304e8fccc01",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_169.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1274
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_17.rgba",
+      "size": 4096,
+      "sha256": "886a51fe505222d872ffc19e207bb71fe0724cf3daab6d6ff1f6643bb26c47eb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_17.rgba.zst",
+      "compression": "zstd",
+      "download_size": 647
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_170.rgba",
+      "size": 4096,
+      "sha256": "6be7b80379088e543d79495d8cb8755cbf6ea2278ac0dc55553ca6d35434f314",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_170.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1524
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_171.rgba",
+      "size": 4096,
+      "sha256": "8dcbc057de82ecee770caf4a47f24fa8d1eef2cd34f4510bafe902f36741677f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_171.rgba.zst",
+      "compression": "zstd",
+      "download_size": 529
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_172.rgba",
+      "size": 4096,
+      "sha256": "dd20348abaac15a098a5418a7f2d81100f0e76a1752d180e888846319bea53c7",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_172.rgba.zst",
+      "compression": "zstd",
+      "download_size": 719
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_173.rgba",
+      "size": 4096,
+      "sha256": "36dccc4a2d2e883021f25326ff88dbadb9a0bf89ea35f0067f9424e92f31af4e",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_173.rgba.zst",
+      "compression": "zstd",
+      "download_size": 649
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_174.rgba",
+      "size": 4096,
+      "sha256": "4a17f72d9b796ff5e37b434fa9f592f9bbf98460cc6a14dc3b317172a3636a4a",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_174.rgba.zst",
+      "compression": "zstd",
+      "download_size": 665
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_175.rgba",
+      "size": 4096,
+      "sha256": "23edd59c75cf3cc029f90cb5ac421f79c70bf71f2819dd16360fb78dc41912b7",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_175.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1040
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_176.rgba",
+      "size": 4096,
+      "sha256": "4d9a0a65976df6b88cd6301b829d9bdbc4f5d2bdf403102bb7d99e3f241776e1",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_176.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1040
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_177.rgba",
+      "size": 4096,
+      "sha256": "a6650fb58dfbe7499d14c5557f95cc52c2a8614a44779ac3f2bdfac2612a7036",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_177.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1011
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_178.rgba",
+      "size": 4096,
+      "sha256": "87097a87cae36377dce49b41a800e1a49e325fe6aab48aa82f8888cf5844c7de",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_178.rgba.zst",
+      "compression": "zstd",
+      "download_size": 828
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_179.rgba",
+      "size": 4096,
+      "sha256": "1d08e217433367dacba5dbeba888a2efdb5b927902b6afa8ceafc3d6ac957f9b",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_179.rgba.zst",
+      "compression": "zstd",
+      "download_size": 738
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_18.rgba",
+      "size": 4096,
+      "sha256": "4b0ad2eb8e4586e086b35c55e205674b446c04331c48d300f3d3275d6e07ec45",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_18.rgba.zst",
+      "compression": "zstd",
+      "download_size": 699
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_180.rgba",
+      "size": 4096,
+      "sha256": "67a7566007ae69b0cb6625716a90913d2023ea59c1c30da39db908bf8a5aeb4a",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_180.rgba.zst",
+      "compression": "zstd",
+      "download_size": 739
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_181.rgba",
+      "size": 4096,
+      "sha256": "a8e56c54189ea297c4c5c1f9a7d6c3d271c61ae957de48b8e936654795563076",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_181.rgba.zst",
+      "compression": "zstd",
+      "download_size": 805
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_182.rgba",
+      "size": 4096,
+      "sha256": "eb9916ba921bf0a32099c5f7993d8c13d90f6fc86f232160645a4f87230e2f85",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_182.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1040
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_183.rgba",
+      "size": 4096,
+      "sha256": "1b1b5075a93ab8e3c11e61fda691d765dd64aa67ff90933bab421b7d5f4c6308",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_183.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1110
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_184.rgba",
+      "size": 4096,
+      "sha256": "488539ca99472e39a6a7936cd0c30fa569fcb3f29da140b2ec8d8d34060bf11f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_184.rgba.zst",
+      "compression": "zstd",
+      "download_size": 836
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_185.rgba",
+      "size": 4096,
+      "sha256": "8a058508b93b63edcc3e0f179cda17e1a85fad922dbfde6f970eee24d29f5dfd",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_185.rgba.zst",
+      "compression": "zstd",
+      "download_size": 833
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_186.rgba",
+      "size": 4096,
+      "sha256": "90fb0b214350cd060c895a3bd59f46327ed96a5abe4a34e4df6f04ce525ffc5b",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_186.rgba.zst",
+      "compression": "zstd",
+      "download_size": 455
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_187.rgba",
+      "size": 4096,
+      "sha256": "6f178019102fbe1bedc447614b1715e3cf969fb58551105f7856db05560b3880",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_187.rgba.zst",
+      "compression": "zstd",
+      "download_size": 471
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_188.rgba",
+      "size": 4096,
+      "sha256": "06672ccd1afe63ff4039b24c6f11c046d8aefb0d6fcd7937e40309452e5c7d24",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_188.rgba.zst",
+      "compression": "zstd",
+      "download_size": 584
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_189.rgba",
+      "size": 4096,
+      "sha256": "2d1a0ddabeac07a3fd372f543ccf0eee9f3cb4fd00e774c194edf0e11c7909a5",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_189.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1191
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_19.rgba",
+      "size": 4096,
+      "sha256": "ceea119c3b041d399b6d3763a260296df5d4be3239cb32909f63fde2b04b8589",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_19.rgba.zst",
+      "compression": "zstd",
+      "download_size": 905
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_190.rgba",
+      "size": 4096,
+      "sha256": "0cdae5fabbd5e1e648534f28482b435d214bd50da9043344c35cc5bc56898947",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_190.rgba.zst",
+      "compression": "zstd",
+      "download_size": 504
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_191.rgba",
+      "size": 4096,
+      "sha256": "e652dd82e5a0d68320a432849f9beb7a615716b076c83e6f9e25101513c879a8",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_191.rgba.zst",
+      "compression": "zstd",
+      "download_size": 778
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_192.rgba",
+      "size": 4096,
+      "sha256": "c1458affa6325023b8570b9260df1d18fe8eacf9877e0c478530454606745a13",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_192.rgba.zst",
+      "compression": "zstd",
+      "download_size": 841
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_193.rgba",
+      "size": 4096,
+      "sha256": "ff125e5e3f95722d605a1b0ecef72cbab4f2e077a40eb762bb87d731b3ec72f3",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_193.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1387
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_194.rgba",
+      "size": 4096,
+      "sha256": "a4a5c9da825627d20ae21d44e15d682c29479229ec9ed606a4ec1f21eeb0581a",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_194.rgba.zst",
+      "compression": "zstd",
+      "download_size": 991
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_2.rgba",
+      "size": 4096,
+      "sha256": "bf944e2df1acb6ad822835d4291cb024c8da9ce8509ced8cc5ce4ca1acfb838d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_2.rgba.zst",
+      "compression": "zstd",
+      "download_size": 783
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_20.rgba",
+      "size": 4096,
+      "sha256": "391f517b60586d68dfdbe57e880cfcbe27516cf5104f1e39b72d144b62b44ff8",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_20.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1366
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_21.rgba",
+      "size": 4096,
+      "sha256": "b033b114b64f6f2019be2f61c39bc2b7ee59fca921dd9b0647d2d3d8834d6a3d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_21.rgba.zst",
+      "compression": "zstd",
+      "download_size": 543
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_22.rgba",
+      "size": 4096,
+      "sha256": "e16d6dc4f8244217cc2f37c6751614b1149d445ef376874ede1f05b7037b3469",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_22.rgba.zst",
+      "compression": "zstd",
+      "download_size": 770
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_23.rgba",
+      "size": 4096,
+      "sha256": "398f542e99e0dfde2aabda7ccd4775bd669ff8743866c6cf581228b9f9527830",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_23.rgba.zst",
+      "compression": "zstd",
+      "download_size": 754
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_24.rgba",
+      "size": 4096,
+      "sha256": "1e1c8ac0a3135a1706e052ce98bc01b43481eda967363296f66522babc532629",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_24.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1514
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_25.rgba",
+      "size": 4096,
+      "sha256": "bd199cc71077f2ff9607edc724e40f99802b537db2fccf08dc54e3bc557dc447",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_25.rgba.zst",
+      "compression": "zstd",
+      "download_size": 540
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_26.rgba",
+      "size": 4096,
+      "sha256": "84467a093ca7840672dacb722bcb2adbc1dd734933c69e787c39403a17590498",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_26.rgba.zst",
+      "compression": "zstd",
+      "download_size": 853
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_27.rgba",
+      "size": 4096,
+      "sha256": "17786f3971d9978a8a23e4ad1ba51d3ce8ba8a15c8af14493da929fc50acda52",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_27.rgba.zst",
+      "compression": "zstd",
+      "download_size": 962
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_28.rgba",
+      "size": 4096,
+      "sha256": "f6fbdd64719cbed55d64a24dfc4493a1e33114e6eedfa9e390a800b11daee2ad",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_28.rgba.zst",
+      "compression": "zstd",
+      "download_size": 570
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_29.rgba",
+      "size": 4096,
+      "sha256": "6aab5adb533aeace2fdedb38752c2d6e381166f0f53b352e98e881c11d7a1087",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_29.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1022
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_3.rgba",
+      "size": 4096,
+      "sha256": "47a5d7753100ba24b93bb493a994c980031e55fac04598e141d246147c84f2f5",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_3.rgba.zst",
+      "compression": "zstd",
+      "download_size": 705
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_30.rgba",
+      "size": 4096,
+      "sha256": "e14169249dd8499063b9cb029706702cd8b975da4965eafa8e5b5d4c112506a2",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_30.rgba.zst",
+      "compression": "zstd",
+      "download_size": 896
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_31.rgba",
+      "size": 4096,
+      "sha256": "8b449d0ffd69321d852bcd6848d7c0bac4b9e497853f8787b92c79502956eb60",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_31.rgba.zst",
+      "compression": "zstd",
+      "download_size": 480
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_32.rgba",
+      "size": 4096,
+      "sha256": "0abb862d1125243000d3ce4545d2caaef8f71bd688c93dd4b57ebb32637c7232",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_32.rgba.zst",
+      "compression": "zstd",
+      "download_size": 815
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_33.rgba",
+      "size": 4096,
+      "sha256": "c8b57a75afb83c34cbcf4f1a3dc7159aae97e7c0d0042a7947337188d4cfcc15",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_33.rgba.zst",
+      "compression": "zstd",
+      "download_size": 991
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_34.rgba",
+      "size": 4096,
+      "sha256": "9663b44fcccc9e99c5aa5ff4642a14ac023e46b56233b1e48642fab481c35120",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_34.rgba.zst",
+      "compression": "zstd",
+      "download_size": 819
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_35.rgba",
+      "size": 4096,
+      "sha256": "172f3e68627c817f608a0f402905f47752496289449ce240b1308f8cae6dc96f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_35.rgba.zst",
+      "compression": "zstd",
+      "download_size": 546
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_36.rgba",
+      "size": 4096,
+      "sha256": "5501d119abdafc8c50e7c5868d9c8470ece53beeaaed9a2330e41da6ef3e225b",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_36.rgba.zst",
+      "compression": "zstd",
+      "download_size": 865
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_37.rgba",
+      "size": 4096,
+      "sha256": "7f0ddb66b7de01719874533632ba424bde929742f2cd83ea0c3e7fc673d77356",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_37.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1081
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_38.rgba",
+      "size": 4096,
+      "sha256": "877d86de66126b4d97b849682a9b2208697091c69975188c82d3f094876d44bf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_38.rgba.zst",
+      "compression": "zstd",
+      "download_size": 832
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_39.rgba",
+      "size": 4096,
+      "sha256": "f4422fe4d363dd2e7f56cccf0ffad8b35035f6258cb1ef4b07684377d304305c",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_39.rgba.zst",
+      "compression": "zstd",
+      "download_size": 819
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_4.rgba",
+      "size": 4096,
+      "sha256": "db2f50387375f8d8bf2d79726a9cef898587f1fc59d949c38e7922cd0f77269f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_4.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1037
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_40.rgba",
+      "size": 4096,
+      "sha256": "85fc9e07f3221f55b452bafc2e908df0d236f5ef2290c95289916e4e21cca5ed",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_40.rgba.zst",
+      "compression": "zstd",
+      "download_size": 963
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_41.rgba",
+      "size": 4096,
+      "sha256": "563e8ae7f1fd3d58f840a003caa388227eab59ac4e2457ed8cc6d66b93ff3ab2",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_41.rgba.zst",
+      "compression": "zstd",
+      "download_size": 647
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_42.rgba",
+      "size": 4096,
+      "sha256": "45ae0d9ccfda7b037b218e8799f1f8a8b63d2f20b17a2f8d76ed7c2706939efc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_42.rgba.zst",
+      "compression": "zstd",
+      "download_size": 721
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_43.rgba",
+      "size": 4096,
+      "sha256": "945e2a1270b99c1fd5008f41007fd2d698ae009a9940c3e50fe933d263ffd44d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_43.rgba.zst",
+      "compression": "zstd",
+      "download_size": 936
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_44.rgba",
+      "size": 4096,
+      "sha256": "0b0bdaa8f1803c453c3f10a83c6d1690f03372c4cf943722825f469d5622cab2",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_44.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1304
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_45.rgba",
+      "size": 4096,
+      "sha256": "509117bae4067c7d0ef924f5fb45e9bebfb19160e3804155b62aecc78a18018c",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_45.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1514
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_46.rgba",
+      "size": 4096,
+      "sha256": "a9b32a653619de1bdd73747e62461b13d39e8bed228885438b98d97ab6c92644",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_46.rgba.zst",
+      "compression": "zstd",
+      "download_size": 939
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_47.rgba",
+      "size": 4096,
+      "sha256": "b8247562b9b58bfebd75f72408dc4d6a847776f1b08c1f144e58a9a4fa69a8e1",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_47.rgba.zst",
+      "compression": "zstd",
+      "download_size": 520
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_48.rgba",
+      "size": 4096,
+      "sha256": "f0cdc55269a9f131b874593a3d3a4e50dae8d154d5b015cdb06e0ee499f7d4af",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_48.rgba.zst",
+      "compression": "zstd",
+      "download_size": 605
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_49.rgba",
+      "size": 4096,
+      "sha256": "29d2f92b9d4d1796c36527ecb2aa2bf78760d8c195d45ba4367922ba976e63d9",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_49.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1028
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_5.rgba",
+      "size": 4096,
+      "sha256": "e4bca5bf94a4ab12d060ec04052f9eafa1d8ce502dc9258f282bcb6ddc3e3470",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_5.rgba.zst",
+      "compression": "zstd",
+      "download_size": 802
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_50.rgba",
+      "size": 4096,
+      "sha256": "a2431a5673be0eb62fecf73669c5e7c034260bb0dae6e136f5ae8e3b3f33ba16",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_50.rgba.zst",
+      "compression": "zstd",
+      "download_size": 646
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_51.rgba",
+      "size": 4096,
+      "sha256": "07a5b34fa3b6dfa50d860b097ac96a103f05b60a1e5748d7c444545ffd6689c4",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_51.rgba.zst",
+      "compression": "zstd",
+      "download_size": 932
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_52.rgba",
+      "size": 4096,
+      "sha256": "1d034938feabb913cf4f218dd53b206e6dd72136ca40424e217e243673313266",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_52.rgba.zst",
+      "compression": "zstd",
+      "download_size": 889
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_53.rgba",
+      "size": 4096,
+      "sha256": "efdcf96dc791ef9401f694fc910474360bb8566649601cf45d074100e77770b5",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_53.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1099
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_54.rgba",
+      "size": 4096,
+      "sha256": "8bd401ff2814a81adb116f039dd332d42007187d6d6dc6c1ba50ad00c2238092",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_54.rgba.zst",
+      "compression": "zstd",
+      "download_size": 715
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_55.rgba",
+      "size": 4096,
+      "sha256": "7d84590199b5225cfcfc88ed01e7af4b599a808958ec81cbe0570674ad71603a",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_55.rgba.zst",
+      "compression": "zstd",
+      "download_size": 653
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_56.rgba",
+      "size": 4096,
+      "sha256": "7c2b67fb1f3d8e7135b41fef5bd38a0ccfda0fc741b4d37e113d461c1b0eb417",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_56.rgba.zst",
+      "compression": "zstd",
+      "download_size": 975
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_57.rgba",
+      "size": 4096,
+      "sha256": "4a1d80bf9b4ef6f3a86849d7e3739e4bc276ad0c892ff9fa1803c79863ac40be",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_57.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1022
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_58.rgba",
+      "size": 4096,
+      "sha256": "89ea47a080a2ac267cb208d7c5364d2f94b0d27343f6356ed9a55f3bb231f5ca",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_58.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1116
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_59.rgba",
+      "size": 4096,
+      "sha256": "8b2ae8f8d9e29f3bac8864df21b0d5bc537340127b1fa7805b590990b97c1e13",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_59.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1771
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_6.rgba",
+      "size": 4096,
+      "sha256": "10fa4078bc474d03bd12490af4bf153b3133c9759b2c9e07021b9645fd191cea",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_6.rgba.zst",
+      "compression": "zstd",
+      "download_size": 772
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_60.rgba",
+      "size": 4096,
+      "sha256": "8dc8e300025a295081a0e6e3384c3cbff0feaebec5f6c1d2188b20106a4f6061",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_60.rgba.zst",
+      "compression": "zstd",
+      "download_size": 780
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_61.rgba",
+      "size": 4096,
+      "sha256": "0a9f5d8300e3932bcd518c498454c358288c3ae41993db298db3af508966f54d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_61.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1668
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_62.rgba",
+      "size": 4096,
+      "sha256": "58ac787d7c0ad2e9e5ff6e86f175590b071584f0d0519bb6460ead601ca7c6ec",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_62.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1631
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_63.rgba",
+      "size": 4096,
+      "sha256": "e3159d9134d869652adc5608d46d1abe1b9c6f2129074a746c7cb84d8c8f2c14",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_63.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1591
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_64.rgba",
+      "size": 4096,
+      "sha256": "23483ea77c72b5a8932d00c9258e996fcd6729ba6c523b476aef67561a862e56",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_64.rgba.zst",
+      "compression": "zstd",
+      "download_size": 793
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_65.rgba",
+      "size": 4096,
+      "sha256": "9b5b62d2d70b32d4f4cfa6ae7f498ea362f7decb61302d9ea1bbae374f39e8d9",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_65.rgba.zst",
+      "compression": "zstd",
+      "download_size": 955
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_66.rgba",
+      "size": 4096,
+      "sha256": "e51ae50f3c3dcd7be0b691cc5a38d987df7541baa50d072ef2c059499920ae05",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_66.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1303
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_67.rgba",
+      "size": 4096,
+      "sha256": "deba03a4b306abe3e68abc756b2500f5e00fb31727f0d10d885e969d87fe17db",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_67.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1535
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_68.rgba",
+      "size": 4096,
+      "sha256": "841468cbeaf3b35cd7357b9dd05b32eb653a7eef43acae29dac787b864400679",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_68.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1696
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_69.rgba",
+      "size": 4096,
+      "sha256": "372295db17636216f7c3d4d1232550bc4d4d908d8777e5aea949b03c3cbe59ef",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_69.rgba.zst",
+      "compression": "zstd",
+      "download_size": 954
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_7.rgba",
+      "size": 4096,
+      "sha256": "a20bfefc59a250bbf575fe6d54f48f6216d3f649fb9a9a46887595667dab8809",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_7.rgba.zst",
+      "compression": "zstd",
+      "download_size": 576
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_70.rgba",
+      "size": 4096,
+      "sha256": "861221c5ebd018f348804caefb773155efcffa1849a97a1b808bd148635c909f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_70.rgba.zst",
+      "compression": "zstd",
+      "download_size": 941
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_71.rgba",
+      "size": 4096,
+      "sha256": "2c7ca9adeea713a197e0d7b1b12adcec70e3ad68a3bb453ced1eb190cb94e5d6",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_71.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1068
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_72.rgba",
+      "size": 4096,
+      "sha256": "7d3abe0d84448186c1f77792dab210916ce0cfa559a14da4c6c72bafd9636261",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_72.rgba.zst",
+      "compression": "zstd",
+      "download_size": 725
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_73.rgba",
+      "size": 4096,
+      "sha256": "d95380015e68527690825f054c1da14a13f98cc5d6e029ea10e10be40598bb09",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_73.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1162
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_74.rgba",
+      "size": 4096,
+      "sha256": "2203b82edf780a35753e5c926b7cc570e66b1dd36d09f8d03e3cecc577fe2fad",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_74.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1232
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_75.rgba",
+      "size": 4096,
+      "sha256": "d477e25b49506b1ae222a6946c9c34585adfba0b9fb95b28c6e7180936f00b27",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_75.rgba.zst",
+      "compression": "zstd",
+      "download_size": 894
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_76.rgba",
+      "size": 4096,
+      "sha256": "3acaf3897d567c1feacead2d1047dfb352efbc1c0c0830b6b459f44e5e66781d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_76.rgba.zst",
+      "compression": "zstd",
+      "download_size": 855
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_77.rgba",
+      "size": 4096,
+      "sha256": "94bb73e68fd4e6ff874cdcef8a1aa21ef666668ad94c9cbca97ad166293c2ba3",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_77.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1658
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_78.rgba",
+      "size": 4096,
+      "sha256": "effa9ddefb0271f6ebd6a9ef368fd22479c88089262ee9b9735cfe90d0a08cb7",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_78.rgba.zst",
+      "compression": "zstd",
+      "download_size": 644
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_79.rgba",
+      "size": 4096,
+      "sha256": "16aa2a965b9d04ee66f572217f7b8334ce7743e97a52877e02268ffeddad52a9",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_79.rgba.zst",
+      "compression": "zstd",
+      "download_size": 834
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_8.rgba",
+      "size": 4096,
+      "sha256": "1a382f55d029d6dd192c5649f075d68b8506b8479b3ac42c25f64cbaa5510183",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_8.rgba.zst",
+      "compression": "zstd",
+      "download_size": 454
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_80.rgba",
+      "size": 4096,
+      "sha256": "d8ed85942293d28398b144e3eb38aaea7fd844af48c521aea348ce89d431af1c",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_80.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1015
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_81.rgba",
+      "size": 4096,
+      "sha256": "d865a42b0c1f4e3e558909a8e667ac5345cd40f14e374e3db913a026105741a1",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_81.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1117
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_82.rgba",
+      "size": 4096,
+      "sha256": "ba6f6c10e9f98cc6311104a383ed1d48d85de5a4d9a8e56f26627a3c93b98552",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_82.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1141
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_83.rgba",
+      "size": 4096,
+      "sha256": "dfed50eaff8b2418b01ccba87d0071da4854f473eb95229972d125362c9a818d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_83.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1019
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_84.rgba",
+      "size": 4096,
+      "sha256": "b1379cc16793955695ef5206ca014b17c94bd0afb728619443ca41c6169e013d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_84.rgba.zst",
+      "compression": "zstd",
+      "download_size": 469
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_85.rgba",
+      "size": 4096,
+      "sha256": "072fb038e1ef939801155e414f9c59663fd03e6161281f29edba1e573082adbd",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_85.rgba.zst",
+      "compression": "zstd",
+      "download_size": 813
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_86.rgba",
+      "size": 4096,
+      "sha256": "097ff7db7331344f81be9bc5f04340af23ea99a2eb2456e805e0ede636bfcae1",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_86.rgba.zst",
+      "compression": "zstd",
+      "download_size": 375
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_87.rgba",
+      "size": 4096,
+      "sha256": "6ad7d92335d3313757940239ec1a20f96f0ef3f0de410af91804e36faa2a65f0",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_87.rgba.zst",
+      "compression": "zstd",
+      "download_size": 244
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_88.rgba",
+      "size": 4096,
+      "sha256": "ff6feacf9ddcb4771cd6903d7aabcc20b9d7fb27ab387c4200a36a3efa8c3ee8",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_88.rgba.zst",
+      "compression": "zstd",
+      "download_size": 301
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_89.rgba",
+      "size": 4096,
+      "sha256": "b2ff473625cb2a3eb617d528de36528e68d7e2adb27cb1860d34f059277301f6",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_89.rgba.zst",
+      "compression": "zstd",
+      "download_size": 512
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_9.rgba",
+      "size": 4096,
+      "sha256": "61b25dab74bc94c090b0096df68a221b71901ca21e8955d97ffab4b82e549803",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_9.rgba.zst",
+      "compression": "zstd",
+      "download_size": 526
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_90.rgba",
+      "size": 4096,
+      "sha256": "ff3bd3ce33cd4023aec6d3b00e55e1df34d2e2685f7862c59cd8e5c201c8d78e",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_90.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1051
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_91.rgba",
+      "size": 4096,
+      "sha256": "48f2636c45153d0683f08310aa45cabff12e5b6fa900f1a1ebb91390a6c7c761",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_91.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1586
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_92.rgba",
+      "size": 4096,
+      "sha256": "ba06348f053a57e2c0787e6180f41cdca15f2430b295708dbc2eae32beeac515",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_92.rgba.zst",
+      "compression": "zstd",
+      "download_size": 912
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_93.rgba",
+      "size": 4096,
+      "sha256": "18b24d2cd65b9f5bde85a36ba0b54f2086babd40ab77d80e4e35aee17f79d1ac",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_93.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1168
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_94.rgba",
+      "size": 4096,
+      "sha256": "869fb0a8079587d04f2a8b8fce935d0cddda64c251c8aee30b8fafc2329d7ee0",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_94.rgba.zst",
+      "compression": "zstd",
+      "download_size": 876
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_95.rgba",
+      "size": 4096,
+      "sha256": "e6ae5994ef45ff691375b7123a983aaabc9ffe155dc52fbbdd33eef588e4a085",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_95.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1683
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_96.rgba",
+      "size": 4096,
+      "sha256": "eabc2028dc0f2b40b50492e50c81d28275c3817902d5a22160a49aa9af7485bd",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_96.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1106
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_97.rgba",
+      "size": 4096,
+      "sha256": "0fc9359222c57095dd8b6339bf156f4d88bfd8ca1916b9ddd765d51fe4ea39af",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_97.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1291
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_98.rgba",
+      "size": 4096,
+      "sha256": "3eec586250af9828cd16020c645152528b2d026d5c11f6bc1aa1df30ca773821",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_98.rgba.zst",
+      "compression": "zstd",
+      "download_size": 767
+    },
+    {
+      "path": "SAMP/nexion_radar/blips/blip_99.rgba",
+      "size": 4096,
+      "sha256": "5abfab7742a9d6e40ea9fa659fd12a001813eee16b116c3ed70592ccb07be20f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__blips__blip_99.rgba.zst",
+      "compression": "zstd",
+      "download_size": 1606
+    },
+    {
+      "path": "SAMP/nexion_radar/map_minimap.rgba",
+      "size": 4194304,
+      "sha256": "e84743d4afa221e270f06e8260e65e4ccf1ecc00e04bcee73f97a63834c3f73c",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__map_minimap.rgba.zst",
+      "compression": "zstd",
+      "download_size": 379319
+    },
+    {
+      "path": "SAMP/nexion_radar/marker.rgba",
+      "size": 7396,
+      "sha256": "ef14f16f1930b224ffc09837d0c2ce9f653e27972f5ce340c8f1c75a813d6c2b",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__marker.rgba.zst",
+      "compression": "zstd",
+      "download_size": 437
+    },
+    {
+      "path": "SAMP/nexion_radar/nodes.json",
+      "size": 6348425,
+      "sha256": "128eb82ce61d421ad680d05fe635d077b1237d31feaa9be19730decfdec944bc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__nexion_radar__nodes.json.zst",
+      "compression": "zstd",
+      "download_size": 529840
+    },
+    {
       "path": "SAMP/outfit.dat",
       "size": 5113,
       "sha256": "46c9d0af31496931602474a5aa2720f5b5bedff55ac81f7ff6021c3cfccbd4df",
@@ -1911,6 +3501,30 @@
       "size": 184320,
       "sha256": "adf3b20e847316aefde6cbf47eeae2e77c8e9185e096c8ed9668e60bd2ff11a4",
       "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__script.img"
+    },
+    {
+      "path": "SAMP/sky_dawn.jpg",
+      "size": 233697,
+      "sha256": "ad4025310a6e5d0319ad3e619a614f7b8731ef58f13f3403d06638f677d6c96d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__sky_dawn.jpg"
+    },
+    {
+      "path": "SAMP/sky_day.jpg",
+      "size": 236788,
+      "sha256": "f34cde468dc44848c8b666187e0e010ee67c97093069f240800915fac74a5137",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__sky_day.jpg"
+    },
+    {
+      "path": "SAMP/sky_night.jpg",
+      "size": 70191,
+      "sha256": "4d8c94c9c2abc0f9fec2a8493c7ae69069c0b2be539fa1dff73671535d7b27d3",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__sky_night.jpg"
+    },
+    {
+      "path": "SAMP/sky_sunset.jpg",
+      "size": 104412,
+      "sha256": "28df5a4a948f0109b440deb2f436893c2fc46ac2be32fdaaa71eaeb9ab096fc8",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__sky_sunset.jpg"
     },
     {
       "path": "SAMP/skybox.json",

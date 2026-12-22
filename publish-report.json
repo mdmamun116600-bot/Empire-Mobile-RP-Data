@@ -1,13 +1,13 @@
 {
   "source_release": "files-v1",
-  "source_files": 461,
+  "source_files": 664,
   "removed_files": 0,
   "removed": [],
   "release_tag": "files-v2",
-  "kept_files": 461,
-  "unique_assets": 390,
-  "total_bytes": 1897548994,
-  "unique_asset_bytes": 1183606444,
+  "kept_files": 664,
+  "unique_assets": 593,
+  "total_bytes": 1916590054,
+  "unique_asset_bytes": 1189232791,
   "largest_files": [
     {
       "path": "texdb/gta3.img",
