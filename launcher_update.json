@@ -1,8 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.20",
-  "versionCode": 125,
-  "update_url": "https://muse.ai/files/1545712895285725/1877843830088970/iecc1tbrm6fgw59h7nrz5035/Empire-Mobile-RP-build_1.0.20.apk",
-  "url": "https://muse.ai/files/1545712895285725/1877843830088970/iecc1tbrm6fgw59h7nrz5035/Empire-Mobile-RP-build_1.0.20.apk",
-  "changelog": "Graphics fix: 8x anisotropic filtering (sharper road/distant textures), texdb preflight before PLAY (missing textures download first instead of black mapping), RenderQueue buffer 1MB to 4MB for heavy mapping, graphics settings in settings.ini."
+  "version": "build_1.0.21",
+  "versionCode": 126,
+  "update_url": "https://muse.ai/files/1545712895285725/1511796007280996/y7l950x8ozg9u9a8vig9ov8p/Empire-Mobile-RP-build_1.0.21.apk",
+  "url": "https://muse.ai/files/1545712895285725/1511796007280996/y7l950x8ozg9u9a8vig9ov8p/Empire-Mobile-RP-build_1.0.21.apk",
+  "size": 52699688,
+  "sha256": "6205c046681174be4e0d843a75b376cea52c5cac610fc2752ba341652e1010c0",
+  "changelog": "Urgent fix: 1.0.20 crash on launch fixed (missing LauncherUi class in dex). Updater now verifies size + SHA-256 + APK parse before install, resumes downloads, caches verified APK (no redownload loop). Shortcut panel redesigned: clean rounded dark-glass keys, purple accent, slide animation. Graphics fixes from 1.0.20 kept."
 }
