@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.25",
-  "versionCode": 130,
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.25/Empire-Mobile-RP-build_1.0.25.apk",
-  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.25/Empire-Mobile-RP-build_1.0.25.apk",
-  "size": 143120572,
-  "sha256": "468daee6b3c12593a45a3d624c2fcb80367bb068e9c966a12c0a3849cd8c044e",
-  "changelog": "32-bit + arm64 support in one APK, graphics floor kept High (render scale 100%, anisotropic 8x), spawn fix from build_1.0.24 retained."
+  "version": "build_1.0.26",
+  "versionCode": 131,
+  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.26/Empire-Mobile-RP-build_1.0.26.apk",
+  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.26/Empire-Mobile-RP-build_1.0.26.apk",
+  "size": 143120164,
+  "sha256": "08a2d887cc92438384379a6b0fc5d37fc17a7359c11a33915020cbe5c112e47b",
+  "changelog": "Chat input box like SAMP Unity: Your message... bar with clock history list, / button, up/down previous messages (saved). ESC shortcut fixed: closes settings/dialog/TAB list/chat properly, never opens settings. 32-bit + arm64."
 }
