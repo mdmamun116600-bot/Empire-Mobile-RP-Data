@@ -1,8 +1,8 @@
 {
   "update": true,
-  "version": "build_1.0.14",
-  "versionCode": 119,
-  "update_url": "https://muse.ai/files/1545712895285725/4643273525920566/zsnpl9q6rgwekftd2ek845ez/Empire-Mobile-RP-build_1.0.14.apk",
-  "url": "https://muse.ai/files/1545712895285725/4643273525920566/zsnpl9q6rgwekftd2ek845ez/Empire-Mobile-RP-build_1.0.14.apk",
-  "changelog": "HD realistic skybox, shortcut key panel, F8 clean screenshot, weapon image button, per-file resumable game data download."
+  "version": "build_1.0.15",
+  "versionCode": 120,
+  "update_url": "https://muse.ai/files/1545712895285725/1016955177701319/bkev42t7rzqd6w9778qmsh62/Empire-Mobile-RP-build_1.0.15.apk",
+  "url": "https://muse.ai/files/1545712895285725/1016955177701319/bkev42t7rzqd6w9778qmsh62/Empire-Mobile-RP-build_1.0.15.apk",
+  "changelog": "HD skybox fix, smaller APK (skybox/radar/music now in per-file data), shortcut key panel, F8 clean screenshot."
 }
