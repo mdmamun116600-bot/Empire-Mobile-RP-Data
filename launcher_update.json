@@ -1,8 +1,8 @@
 {
   "update": true,
-  "version": "build_1.0.15",
-  "versionCode": 120,
-  "update_url": "https://muse.ai/files/1545712895285725/1016955177701319/bkev42t7rzqd6w9778qmsh62/Empire-Mobile-RP-build_1.0.15.apk",
-  "url": "https://muse.ai/files/1545712895285725/1016955177701319/bkev42t7rzqd6w9778qmsh62/Empire-Mobile-RP-build_1.0.15.apk",
-  "changelog": "HD skybox fix, smaller APK (skybox/radar/music now in per-file data), shortcut key panel, F8 clean screenshot."
+  "version": "build_1.0.16",
+  "versionCode": 121,
+  "update_url": "https://muse.ai/files/1545712895285725/1164850746360999/kniqgz8nodzbk62moqcao9xf/Empire-Mobile-RP-build_1.0.16.apk",
+  "url": "https://muse.ai/files/1545712895285725/1164850746360999/kniqgz8nodzbk62moqcao9xf/Empire-Mobile-RP-build_1.0.16.apk",
+  "changelog": "Graphics quality fix (100% render scale, high visual preset, draw distance, shadows/reflections) and animated billboard/material text blank fix."
 }
