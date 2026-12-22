@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.26",
-  "versionCode": 131,
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.26/Empire-Mobile-RP-build_1.0.26.apk",
-  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.26/Empire-Mobile-RP-build_1.0.26.apk",
+  "version": "build_1.0.27",
+  "versionCode": 132,
+  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.27/Empire-Mobile-RP-build_1.0.27.apk",
+  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.27/Empire-Mobile-RP-build_1.0.27.apk",
   "size": 143120164,
-  "sha256": "08a2d887cc92438384379a6b0fc5d37fc17a7359c11a33915020cbe5c112e47b",
-  "changelog": "Chat input box like SAMP Unity: Your message... bar with clock history list, / button, up/down previous messages (saved). ESC shortcut fixed: closes settings/dialog/TAB list/chat properly, never opens settings. 32-bit + arm64."
+  "sha256": "a9700884d833d4683ad983edd78758047e0e5e3c0faa6523cd7742b7c2449d23",
+  "changelog": "Chat box fixed: compact bar directly under chat lines like SAMP Unity, purple clock history button, small / ^ v buttons, RECENT COMMANDS popup above bar. Keyboard opens on tap. 32-bit + arm64."
 }
