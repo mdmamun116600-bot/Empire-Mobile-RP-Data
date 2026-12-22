@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.21",
-  "versionCode": 126,
-  "update_url": "https://muse.ai/files/1545712895285725/1511796007280996/y7l950x8ozg9u9a8vig9ov8p/Empire-Mobile-RP-build_1.0.21.apk",
-  "url": "https://muse.ai/files/1545712895285725/1511796007280996/y7l950x8ozg9u9a8vig9ov8p/Empire-Mobile-RP-build_1.0.21.apk",
-  "size": 52699688,
-  "sha256": "6205c046681174be4e0d843a75b376cea52c5cac610fc2752ba341652e1010c0",
-  "changelog": "Urgent fix: 1.0.20 crash on launch fixed (missing LauncherUi class in dex). Updater now verifies size + SHA-256 + APK parse before install, resumes downloads, caches verified APK (no redownload loop). Shortcut panel redesigned: clean rounded dark-glass keys, purple accent, slide animation. Graphics fixes from 1.0.20 kept."
+  "version": "build_1.0.22",
+  "versionCode": 127,
+  "update_url": "https://muse.ai/files/1545712895285725/1140154908996238/jzkoa9ivpikmw2yj8qtusoqd/Empire-Mobile-RP-build_1.0.22.apk",
+  "url": "https://muse.ai/files/1545712895285725/1140154908996238/jzkoa9ivpikmw2yj8qtusoqd/Empire-Mobile-RP-build_1.0.22.apk",
+  "size": 52592997,
+  "sha256": "22079174ab9e44398f51e3b10d97a149199fd90b015be03c4921b8f08e39baf7",
+  "changelog": "HUD textdraw fix: Bangladesh flag beside the EMPIRE ROLEPLAY logo now shows fully (green field was missing, only the red dot appeared). Textdraw box/background/sprite colours sent with zero alpha are now drawn correctly, so coloured HUD panels and flag-style boxes render as intended."
 }
