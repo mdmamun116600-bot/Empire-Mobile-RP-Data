@@ -7,97 +7,127 @@
   "kept_files": 664,
   "unique_assets": 593,
   "total_bytes": 1916590054,
-  "unique_asset_bytes": 1189232791,
+  "unique_asset_bytes": 624311341,
   "largest_files": [
     {
       "path": "texdb/gta3.img",
       "size": 283521024,
       "sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3.img"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3.img.zst",
+      "download_size": 97485366,
+      "compression": "zstd"
     },
     {
       "path": "texdb/gta3/gta3.dxt.dat",
       "size": 185362914,
       "sha256": "8f14fc8a1afed17b5b72e1f08bb166b040642d19c2afe9c74d909859f69be01d",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3__gta3.dxt.dat"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3__gta3.dxt.dat.zst",
+      "download_size": 116274551,
+      "compression": "zstd"
     },
     {
       "path": "texdb/gta3/gta3.etc.dat",
       "size": 185362914,
       "sha256": "8f14fc8a1afed17b5b72e1f08bb166b040642d19c2afe9c74d909859f69be01d",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3__gta3.dxt.dat"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3__gta3.dxt.dat.zst",
+      "download_size": 116274551,
+      "compression": "zstd"
     },
     {
       "path": "texdb/gta3/gta3.pvr.dat",
       "size": 185362914,
       "sha256": "8f14fc8a1afed17b5b72e1f08bb166b040642d19c2afe9c74d909859f69be01d",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3__gta3.dxt.dat"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3__gta3.dxt.dat.zst",
+      "download_size": 116274551,
+      "compression": "zstd"
     },
     {
       "path": "audio/SFX/SCRIPT.osw",
       "size": 99239609,
       "sha256": "250fa728c4504a356bf90d070704431bf7b128ba7dfc3ea8cb8d9ee1f3202262",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/audio__SFX__SCRIPT.osw"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/audio__SFX__SCRIPT.osw.zst",
+      "download_size": 95334192,
+      "compression": "zstd"
     },
     {
       "path": "texdb/samp/samp.dxt.dat",
       "size": 51188118,
       "sha256": "c24fe9ad6c9c835a75d7c4fe44c65719db5fccda7677249b217289465f70900d",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__samp__samp.dxt.dat"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__samp__samp.dxt.dat.zst",
+      "download_size": 15338013,
+      "compression": "zstd"
     },
     {
       "path": "texdb/samp/samp.etc.dat",
       "size": 51188118,
       "sha256": "c24fe9ad6c9c835a75d7c4fe44c65719db5fccda7677249b217289465f70900d",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__samp__samp.dxt.dat"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__samp__samp.dxt.dat.zst",
+      "download_size": 15338013,
+      "compression": "zstd"
     },
     {
       "path": "texdb/samp/samp.pvr.dat",
       "size": 51188118,
       "sha256": "c24fe9ad6c9c835a75d7c4fe44c65719db5fccda7677249b217289465f70900d",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__samp__samp.dxt.dat"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__samp__samp.dxt.dat.zst",
+      "download_size": 15338013,
+      "compression": "zstd"
     },
     {
       "path": "texdb/gta_int/gta_int.dxt.dat",
       "size": 48496978,
       "sha256": "59908f3447d43c9e8f6fc2bc7f15c71cf4186b307d8a99cd03e6b3b2a6f7aebc",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta_5Fint__gta_5Fint.dxt.dat"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta_5Fint__gta_5Fint.dxt.dat.zst",
+      "download_size": 31313527,
+      "compression": "zstd"
     },
     {
       "path": "texdb/gta_int/gta_int.etc.dat",
       "size": 48496978,
       "sha256": "59908f3447d43c9e8f6fc2bc7f15c71cf4186b307d8a99cd03e6b3b2a6f7aebc",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta_5Fint__gta_5Fint.dxt.dat"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta_5Fint__gta_5Fint.dxt.dat.zst",
+      "download_size": 31313527,
+      "compression": "zstd"
     },
     {
       "path": "texdb/gta_int/gta_int.pvr.dat",
       "size": 48496978,
       "sha256": "59908f3447d43c9e8f6fc2bc7f15c71cf4186b307d8a99cd03e6b3b2a6f7aebc",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta_5Fint__gta_5Fint.dxt.dat"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta_5Fint__gta_5Fint.dxt.dat.zst",
+      "download_size": 31313527,
+      "compression": "zstd"
     },
     {
       "path": "audio/SFX/SPC_PA.osw",
       "size": 45319767,
       "sha256": "6d25446ef9eb5be25c1a8e5034cc4c7d5d8fd903474efcbe51e7184b6e0dce66",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/audio__SFX__SPC_5FPA.osw"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/audio__SFX__SPC_5FPA.osw.zst",
+      "download_size": 43559330,
+      "compression": "zstd"
     },
     {
       "path": "texdb/gta_int.img",
       "size": 44836864,
       "sha256": "8734b103d0b3004042f36902d15246af53c59a7c42773f1a44fc7cc21d21c5cf",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta_5Fint.img"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta_5Fint.img.zst",
+      "download_size": 14645577,
+      "compression": "zstd"
     },
     {
       "path": "texdb/gta3/gta3.unc.dat",
       "size": 43343318,
       "sha256": "c58410da163bc503892bf21adbcf8205abfe682b54f97311c12901e00eed3c26",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3__gta3.unc.dat"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3__gta3.unc.dat.zst",
+      "download_size": 13771100,
+      "compression": "zstd"
     },
     {
       "path": "audio/SFX/SPC_EA.osw",
       "size": 40734626,
       "sha256": "59114013bd0ee30ecacddf0c7134769908d19c694c03e05ea9cddf412fb7d13c",
-      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/audio__SFX__SPC_5FEA.osw"
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/audio__SFX__SPC_5FEA.osw.zst",
+      "download_size": 39189482,
+      "compression": "zstd"
     }
   ],
   "release_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/tag/files-v2"
