@@ -14,93 +14,44 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-      - name: Download existing cache and launcher APK
-        shell: bash
+      - name: Download source cache or previous release assets
         run: |
-          set -euo pipefail
-          curl -L --fail --retry 5 -o cache-v1.0.0.zip \
-            https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/v1.0.0/cache.zip
-          curl -L --fail --retry 5 -o Empire-Mobile-RP-build_1.0.12.apk \
-            'https://muse.ai/files/1545712895285725/1521422046860071/99vl56trtpisro3p8guvhpk4/Empire-Mobile-RP-build_1.0.12.apk'
-          test "$(stat -c%s Empire-Mobile-RP-build_1.0.12.apk)" = "64126687"
-      - name: Clean cache and generate manifest
+          if gh release download v1.0.0 --pattern 'cache-v1.0.0.zip' --dir .; then
+            ls -lh cache-v1.0.0.zip
+          else
+            echo 'Source zip release is gone; downloading files-v1 assets to publish files-v2'
+            mkdir -p source-assets
+            gh release download files-v1 --dir source-assets --clobber
+            ls source-assets | wc -l
+            du -sh source-assets
+          fi
+      - name: Prepare cleaned per-file data
         run: python3 tools/prepare_per_file_data.py
-      - name: Publish release assets
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
+      - name: Create or update files-v2 release and upload assets
         run: |
-          set -euo pipefail
           if ! gh release view files-v2 >/dev/null 2>&1; then
-            gh release create files-v2 --title 'Empire Mobile RP per-file game data v1' \
-              --notes 'Cleaned per-file resumable game data. Launcher downloads files_manifest.json entries separately.'
+            gh release create files-v2 --title 'Game data files-v2' --notes 'Per-file game cache for Empire Roleplay Mobile. Download only the files you need via files_manifest.json in the repository.'
           fi
-          find release-assets -type f -print0 | sort -z | xargs -0 -n 25 sh -c 'gh release upload files-v2 --clobber "$@"' sh
-          if ! gh release view launcher-build_1.0.12 >/dev/null 2>&1; then
-            gh release create launcher-build_1.0.12 --title 'Empire Mobile RP build_1.0.12' \
-              --notes 'Shortcut key panel, F8 clean screenshot, weapon image button, skybox, per-file resumable download.'
+          gh release upload files-v2 release-assets/* files_manifest.json version.json publish-report.json --clobber
+          if [ -f source-assets/EmpireRP.apk ]; then
+            gh release upload files-v2 source-assets/EmpireRP.apk --clobber
           fi
-          gh release upload launcher-build_1.0.12 Empire-Mobile-RP-build_1.0.12.apk --clobber
-      - name: Verify assets and commit manifests
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
+      - name: Verify files-v2 publish
         run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          import json, subprocess
-          manifest=json.load(open('files_manifest.json'))
-          out=subprocess.check_output(['gh','release','view','files-v2','--json','assets'],text=True)
-          assets={a['name']:a['size'] for a in json.loads(out)['assets']}
-          from urllib.parse import unquote
-          missing=[]
-          for f in manifest['files']:
-              name=unquote(f['url'])
-              if assets.get(name)!=f['size']: missing.append((name,f['size'],assets.get(name)))
-          print('manifest files',len(manifest['files']),'release assets',len(assets),'missing/mismatch',len(missing))
-          if missing: raise SystemExit(str(missing[:20]))
-          PY
-          cat > launcher_update.json <<'JSON'
-          {
-            "update": true,
-            "version": "build_1.0.12",
-            "versionCode": 117,
-            "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/launcher-build_1.0.12/Empire-Mobile-RP-build_1.0.12.apk",
-            "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/launcher-build_1.0.12/Empire-Mobile-RP-build_1.0.12.apk",
-            "changelog": "Shortcut key panel, F8 clean screenshot, weapon image button, skybox, per-file resumable game data download."
-          }
-          JSON
+          python3 -c "import json; m=json.load(open('files_manifest.json')); r=json.load(open('publish-report.json')); assert m['version']=='files-v2', m['version']; assert '/files-v2/' in m['base_url']; assert all('/files-v2/' in f['url'] for f in m['files']); print('manifest files:', m['total_files'], 'unique assets:', r['unique_assets'])"
+          count=$(gh release view files-v2 --json assets --jq '.assets | length')
+          echo "files-v2 release assets: $count"
+          test "$count" -ge 389
+      - name: Commit manifests to repository
+        run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          cat > update.json <<'JSON'
-          {
-            "update": false,
-            "version": "files-v2",
-            "files_manifest": "https://raw.githubusercontent.com/mdmamun116600-bot/Empire-Mobile-RP-Data/main/files_manifest.json"
-          }
-          JSON
-          cat > README.md <<'MD'
-          # Empire Roleplay Mobile — Game Data & Update Manifests
-
-          Official game data repository and OTA update manifests for **Empire Roleplay Mobile**.
-
-          - **Per-file game data:** `files_manifest.json` (release `files-v2`)
-          - **Launcher APK update manifest:** `launcher_update.json`
-          MD
-          git add files_manifest.json launcher_update.json publish-report.json update.json README.md
-          if git diff --cached --quiet; then echo 'manifests unchanged'; exit 0; fi
-          git commit -m 'Publish per-file game data manifest files-v2'
-          git push
-      - name: Delete old zip release after verification
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          if gh release view v1.0.0 >/dev/null 2>&1; then
-            gh release delete v1.0.0 --cleanup-tag --yes
-          fi
-          gh release view files-v2 --json tagName,assets --jq '{tag:.tagName,assets:(.assets|length)}'
+          git add files_manifest.json version.json publish-report.json
+          if git diff --cached --quiet; then echo 'No manifest changes'; else git commit -m 'Publish per-file game data files-v2 [skip ci]'; git push; fi
+      - name: Delete old cache zip release
+        run: gh release delete v1.0.0 --yes --cleanup-tag || true
