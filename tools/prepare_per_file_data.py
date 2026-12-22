@@ -62,6 +62,9 @@ with zipfile.ZipFile(ZIP) as z:
     for info in infos:
         rel=clean_rel(info.filename)
         reason=skip_reason(rel)
+        if info.file_size == 0:
+            # GitHub release assets cannot be zero bytes; empty files are not needed by the game.
+            reason='zero-byte file'
         if reason == 'loose DFF without TXD':
             txd=rel.rsplit('.',1)[0]+'.txd'
             if txd.lower() in all_low: reason=None
