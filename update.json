@@ -1,5 +1,5 @@
 {
   "update": false,
-  "version": "1.0.0",
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/v1.0.0/update.zip"
+  "version": "files-v1",
+  "files_manifest": "https://raw.githubusercontent.com/mdmamun116600-bot/Empire-Mobile-RP-Data/main/files_manifest.json"
 }

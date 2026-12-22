@@ -1,0 +1,727 @@
+{
+  "source_zip_bytes": 1689585378,
+  "source_files": 604,
+  "kept_files": 461,
+  "kept_bytes": 1897548994,
+  "removed_files": 143,
+  "removed_bytes": 1176810553,
+  "unique_assets": 389,
+  "unique_asset_bytes": 1183606444,
+  "removed": [
+    {
+      "path": "logs/logcat_1748196311247.txt",
+      "size": 17028,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196336234.txt",
+      "size": 5286,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196355371.txt",
+      "size": 3704,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196375096.txt",
+      "size": 86722,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196415340.txt",
+      "size": 130894,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196480584.txt",
+      "size": 146061,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196601205.txt",
+      "size": 68527,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196623630.txt",
+      "size": 106686,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196741780.txt",
+      "size": 287847,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196808582.txt",
+      "size": 6623,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196911670.txt",
+      "size": 218161,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748196971704.txt",
+      "size": 4608,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748197361809.txt",
+      "size": 289993,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748197603171.txt",
+      "size": 358076,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748197665407.txt",
+      "size": 4369,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748199066629.txt",
+      "size": 102656,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1748199142065.txt",
+      "size": 173370,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751145864845.txt",
+      "size": 32166,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751182906330.txt",
+      "size": 69352,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751182918399.txt",
+      "size": 22673,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751182942925.txt",
+      "size": 74357,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751182955083.txt",
+      "size": 24343,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751183130923.txt",
+      "size": 75984,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751183144432.txt",
+      "size": 61494,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751183535489.txt",
+      "size": 607019,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751191239723.txt",
+      "size": 33194,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751191242912.txt",
+      "size": 20500,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751191247731.txt",
+      "size": 36539,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751191250182.txt",
+      "size": 19997,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751191336742.txt",
+      "size": 34388,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751191339851.txt",
+      "size": 7342,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751191349687.txt",
+      "size": 34550,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751191351954.txt",
+      "size": 3433,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751191493580.txt",
+      "size": 131527,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751191729414.txt",
+      "size": 699259,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751194893271.txt",
+      "size": 719895,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751267297835.txt",
+      "size": 18933,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751269968303.txt",
+      "size": 261064,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751272062294.txt",
+      "size": 137823,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751272789279.txt",
+      "size": 33035,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751272791600.txt",
+      "size": 17334,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751273477455.txt",
+      "size": 87728,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751273496003.txt",
+      "size": 5536,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751273782204.txt",
+      "size": 73091,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751273794622.txt",
+      "size": 7692,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751274154093.txt",
+      "size": 922682,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751294431204.txt",
+      "size": 331582,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751305622133.txt",
+      "size": 788869,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751307617950.txt",
+      "size": 20147,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751466758016.txt",
+      "size": 417811,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751467281119.txt",
+      "size": 211873,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751468462641.txt",
+      "size": 374209,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751535883143.txt",
+      "size": 19613,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751538459518.txt",
+      "size": 219545,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751538670695.txt",
+      "size": 19344,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751651414425.txt",
+      "size": 523432,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1751792978538.txt",
+      "size": 19488,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752349428763.txt",
+      "size": 3753,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752350883710.txt",
+      "size": 90758,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752352340667.txt",
+      "size": 65334,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752424657322.txt",
+      "size": 112948,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752424877572.txt",
+      "size": 107869,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752427135344.txt",
+      "size": 101210,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752427232844.txt",
+      "size": 108479,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752427273918.txt",
+      "size": 82379,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752427435033.txt",
+      "size": 99234,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752430970812.txt",
+      "size": 117247,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752483202378.txt",
+      "size": 93770,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752483919523.txt",
+      "size": 6096,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752521054696.txt",
+      "size": 142785,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752521582495.txt",
+      "size": 127618,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752521700991.txt",
+      "size": 359222,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752523110589.txt",
+      "size": 99572,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752523325616.txt",
+      "size": 129111,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752523843375.txt",
+      "size": 13969,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752523884485.txt",
+      "size": 97848,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752524068282.txt",
+      "size": 176007,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752524639025.txt",
+      "size": 291776,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752529632570.txt",
+      "size": 68509,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752531270363.txt",
+      "size": 330762,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752531803583.txt",
+      "size": 290249,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752558870285.txt",
+      "size": 535996,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752564038867.txt",
+      "size": 224768,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752564754752.txt",
+      "size": 154363,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752568904667.txt",
+      "size": 233231,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752583191790.txt",
+      "size": 95309,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752669339756.txt",
+      "size": 74773,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752669379709.txt",
+      "size": 62438,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752773734921.txt",
+      "size": 10744,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752773836135.txt",
+      "size": 251708,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752779848299.txt",
+      "size": 13084,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752781878917.txt",
+      "size": 11618,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752784923152.txt",
+      "size": 278307,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752787665108.txt",
+      "size": 106190,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752788001680.txt",
+      "size": 145278,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752788232198.txt",
+      "size": 4638,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752788259390.txt",
+      "size": 148350,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752788409701.txt",
+      "size": 5250,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752788614287.txt",
+      "size": 240169,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752789418395.txt",
+      "size": 98413,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752789520327.txt",
+      "size": 129357,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752791854337.txt",
+      "size": 398619,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752817532446.txt",
+      "size": 276174,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752831830774.txt",
+      "size": 118075,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752832184662.txt",
+      "size": 340752,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752840502579.txt",
+      "size": 222358,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1752929464942.txt",
+      "size": 188605,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1753049968048.txt",
+      "size": 137358,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1753050188222.txt",
+      "size": 74640,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1753050289342.txt",
+      "size": 222327,
+      "reason": "log"
+    },
+    {
+      "path": "logs/logcat_1753098702099.txt",
+      "size": 278516,
+      "reason": "log"
+    },
+    {
+      "path": "SAMP/crashdump.log",
+      "size": 281861,
+      "reason": "player settings/log"
+    },
+    {
+      "path": "SAMP/samp_log.txt",
+      "size": 33200,
+      "reason": "player settings/log"
+    },
+    {
+      "path": "SAMP/server.ini",
+      "size": 31,
+      "reason": "player settings/log"
+    },
+    {
+      "path": "SAMP/settings.ini",
+      "size": 2287,
+      "reason": "player settings/log"
+    },
+    {
+      "path": "SAMP/settings.json",
+      "size": 1097,
+      "reason": "player settings/log"
+    },
+    {
+      "path": "texdb/buffalo.dff",
+      "size": 1103872,
+      "reason": "loose DFF without TXD"
+    },
+    {
+      "path": "texdb/gibdd1.DFF",
+      "size": 1382400,
+      "reason": "loose DFF without TXD"
+    },
+    {
+      "path": "texdb/gibdd2.DFF",
+      "size": 1714176,
+      "reason": "loose DFF without TXD"
+    },
+    {
+      "path": "texdb/gibdd3.DFF",
+      "size": 1466368,
+      "reason": "loose DFF without TXD"
+    },
+    {
+      "path": "texdb/gibdd4.DFF",
+      "size": 1818624,
+      "reason": "loose DFF without TXD"
+    },
+    {
+      "path": "texdb/gta3/New Folder/gta3.etc.dat",
+      "size": 579595554,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/gta3/New Folder/gta3.etc.tmb",
+      "size": 784948,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/gta3/New Folder/gta3.etc.toc",
+      "size": 53572,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/gta_int/New Folder/gta_int.etc.dat",
+      "size": 499305004,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/gta_int/New Folder/gta_int.etc.tmb",
+      "size": 680928,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/gta_int/New Folder/gta_int.etc.toc",
+      "size": 46680,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/manana.dff",
+      "size": 1105920,
+      "reason": "loose DFF without TXD"
+    },
+    {
+      "path": "texdb/mobile/New Folder/mobile.etc.dat",
+      "size": 21415694,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/mobile/New Folder/mobile.etc.tmb",
+      "size": 17828,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/mobile/New Folder/mobile.etc.toc",
+      "size": 792,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/mobile/New Folder/mobile.pvr.dat",
+      "size": 8712314,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/mobile/New Folder/mobile.pvr.tmb",
+      "size": 3940,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/mobile/New Folder/mobile.pvr.toc",
+      "size": 792,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/sentinel.dff",
+      "size": 1056768,
+      "reason": "loose DFF without TXD"
+    },
+    {
+      "path": "texdb/txd/New Folder/txd.etc.dat",
+      "size": 33967554,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/txd/New Folder/txd.etc.tmb",
+      "size": 89636,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "texdb/txd/New Folder/txd.etc.toc",
+      "size": 3356,
+      "reason": "duplicate New Folder"
+    },
+    {
+      "path": "gta_sa.set",
+      "size": 167,
+      "reason": "player settings/log"
+    },
+    {
+      "path": "gtasatelem.set",
+      "size": 392,
+      "reason": "player settings/log"
+    },
+    {
+      "path": "logcat.txt",
+      "size": 4569236,
+      "reason": "player settings/log"
+    },
+    {
+      "path": "samp_log.txt",
+      "size": 168195,
+      "reason": "player settings/log"
+    },
+    {
+      "path": "data/maps/new 1.txt",
+      "size": 0,
+      "reason": "zero-byte file"
+    }
+  ]
+}
