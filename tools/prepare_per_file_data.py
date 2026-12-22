@@ -101,7 +101,7 @@ if sky_rel.lower() not in seen_paths:
     kept.append({'path':sky_rel,'url':quote(asset),'size':len(sky_content),'sha256':hashlib.sha256(sky_content).hexdigest()})
 
 kept.sort(key=lambda x:x['path'].lower())
-manifest={'version':'files-v1','base_url':BASE,'files':kept}
+manifest={'version':'files-v2','base_url':BASE,'files':kept}
 (ROOT/'files_manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 report={
  'source_zip_bytes':ZIP.stat().st_size,
