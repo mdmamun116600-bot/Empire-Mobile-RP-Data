@@ -1,0 +1,42 @@
+name: Publish launcher APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-launcher.yml'
+      - 'launcher-release.json'
+permissions:
+  contents: write
+concurrency:
+  group: publish-launcher
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download parts, reassemble, verify, publish release
+        run: |
+          set -e
+          python3 - <<'PY'
+          import json, urllib.request
+          cfg=json.load(open('launcher-release.json'))
+          with open(cfg['file'],'wb') as out:
+              for url in cfg['parts']:
+                  print('downloading',url)
+                  out.write(urllib.request.urlopen(url).read())
+          PY
+          SHA=$(python3 -c "import json;print(json.load(open('launcher-release.json'))['sha256'])")
+          TAG=$(python3 -c "import json;print(json.load(open('launcher-release.json'))['tag'])")
+          FILE=$(python3 -c "import json;print(json.load(open('launcher-release.json'))['file'])")
+          echo "$SHA  $FILE" | sha256sum -c -
+          ls -l "$FILE"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "Empire Mobile RP $TAG" --notes "Launcher APK $TAG (32-bit + arm64). Verified SHA-256: $SHA"
+          fi
+          gh release upload "$TAG" "$FILE" --clobber
+          gh release view "$TAG" --json assets --jq '.assets[] | .name + " " + (.size|tostring)'
