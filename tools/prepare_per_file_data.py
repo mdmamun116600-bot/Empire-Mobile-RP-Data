@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import hashlib, json, shutil, zipfile
+import hashlib, json, shutil, urllib.request, zipfile
 from pathlib import Path
 from urllib.parse import quote, unquote
 
@@ -33,6 +33,27 @@ def skip_reason(rel):
     if low.startswith('models/txd/') and low.endswith('.txt'): return 'stray text in txd folder'
     return None
 
+
+ADDITIONS_URL = 'https://muse.ai/files/1545712895285725/1042271422265164/q70mkl2phm3n4pehqfvsgjv4/empire-data-additions-v2.zip'
+def merge_additions(kept, seen):
+    # Skybox/radar/music/death files moved out of the APK (build_1.0.15 shrink).
+    paths = {x['path'] for x in kept}
+    if 'SAMP/sky_dawn.jpg' in paths: return
+    zpath = ROOT / 'empire-data-additions-v2.zip'
+    urllib.request.urlretrieve(ADDITIONS_URL, zpath)
+    with zipfile.ZipFile(zpath) as z:
+        additions = json.loads(z.read('manifest-additions.json'))['files']
+        for info in z.infolist():
+            if info.is_dir() or not info.filename.startswith('release-assets/'): continue
+            name = Path(info.filename).name
+            with z.open(info) as src, open(ASSETS / name, 'wb') as out: shutil.copyfileobj(src, out, 1024*1024)
+    for e in additions:
+        if e['path'] in paths: continue
+        entry = {'path': e['path'], 'size': e['size'], 'sha256': e['sha256'], 'url': BASE + quote(e['url'])}
+        for k in ('compression','download_size'):
+            if k in e: entry[k] = e[k]
+        kept.append(entry); seen[e['sha256']] = e['url']
+
 def write_outputs(kept, seen, report):
     kept.sort(key=lambda x: x['path'].lower())
     total = sum(x['size'] for x in kept)
@@ -50,11 +71,17 @@ def prepare_from_previous_release():
     kept = []; seen = {}
     for entry in source['files']:
         asset = unquote(entry['url'].rsplit('/', 1)[-1]); src = SOURCE_ASSETS / asset
-        if not src.exists(): raise FileNotFoundError(f"Missing {SOURCE_TAG} asset: {asset}")
-        digest = sha256(src)
-        if digest != entry['sha256']: raise ValueError(f"SHA-256 mismatch for {asset}")
+        if not src.exists():
+            if entry['path'].startswith('SAMP/'): continue  # additions, merged below
+            raise FileNotFoundError(f"Missing {SOURCE_TAG} asset: {asset}")
+        digest = entry['sha256']
+        if 'compression' not in entry and sha256(src) != digest: raise ValueError(f"SHA-256 mismatch for {asset}")
         if digest not in seen: shutil.copy2(src, ASSETS / asset); seen[digest] = asset
-        kept.append({'path': entry['path'], 'size': entry['size'], 'sha256': digest, 'url': BASE + quote(asset)})
+        e2 = {'path': entry['path'], 'size': entry['size'], 'sha256': digest, 'url': BASE + quote(asset)}
+        for k in ('compression','download_size'):
+            if k in entry: e2[k] = entry[k]
+        kept.append(e2)
+    merge_additions(kept, seen)
     write_outputs(kept, seen, {'source_release': SOURCE_TAG, 'source_files': len(kept), 'removed_files': 0, 'removed': []})
 
 def main():
@@ -82,6 +109,7 @@ def main():
                     candidate = f"{Path(asset).stem}__{n}{Path(asset).suffix}"; n += 1
                 asset = candidate; shutil.copy2(dest, ASSETS / asset); seen[digest] = asset
             kept.append({'path': rel, 'size': dest.stat().st_size, 'sha256': digest, 'url': BASE + quote(asset)})
+    merge_additions(kept, seen)
     write_outputs(kept, seen, {'source_zip_bytes': ZIP.stat().st_size, 'source_files': source_files, 'removed_files': len(removed), 'removed': sorted(removed, key=lambda x: x['path'].lower())})
 
 if __name__ == '__main__':
