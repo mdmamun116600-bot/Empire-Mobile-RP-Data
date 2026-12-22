@@ -1,6 +1,8 @@
 {
-  "version": "build_1.0.1",
-  "versionCode": 106,
-  "url": "",
-  "changelog": "Empire Roleplay Mobile initial English release."
+  "update": true,
+  "version": "build_1.0.9",
+  "versionCode": 114,
+  "update_url": "https://muse.ai/files/1545712895285725/1636761511531824/nke87jljjovyx3ymyrtjp5pl/Empire-Mobile-RP-build_1.0.9.apk",
+  "url": "https://muse.ai/files/1545712895285725/1636761511531824/nke87jljjovyx3ymyrtjp5pl/Empire-Mobile-RP-build_1.0.9.apk",
+  "changelog": "INTERACT button, corner logo removed, white E logo, map icons, weapon switch, Empire loading screen."
 }
