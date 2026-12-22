@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.22",
-  "versionCode": 127,
-  "update_url": "https://muse.ai/files/1545712895285725/1140154908996238/jzkoa9ivpikmw2yj8qtusoqd/Empire-Mobile-RP-build_1.0.22.apk",
-  "url": "https://muse.ai/files/1545712895285725/1140154908996238/jzkoa9ivpikmw2yj8qtusoqd/Empire-Mobile-RP-build_1.0.22.apk",
-  "size": 52592997,
-  "sha256": "22079174ab9e44398f51e3b10d97a149199fd90b015be03c4921b8f08e39baf7",
-  "changelog": "HUD textdraw fix: Bangladesh flag beside the EMPIRE ROLEPLAY logo now shows fully (green field was missing, only the red dot appeared). Textdraw box/background/sprite colours sent with zero alpha are now drawn correctly, so coloured HUD panels and flag-style boxes render as intended."
+  "version": "build_1.0.23",
+  "versionCode": 128,
+  "update_url": "https://muse.ai/files/1545712895285725/1488134574392153/va92ggvujuzv4uxe12oajioe/Empire-Mobile-RP-build_1.0.23.apk",
+  "url": "https://muse.ai/files/1545712895285725/1488134574392153/va92ggvujuzv4uxe12oajioe/Empire-Mobile-RP-build_1.0.23.apk",
+  "size": 52699688,
+  "sha256": "61a57cdef88a21410fdf92e776c449695b4d6585fd45885977c2c038dc4d9e66",
+  "changelog": "Login screen regression from 1.0.22 fixed: blanket alpha forcing reverted, large transparent glow/spacer textdraws render as before. Bangladesh flag green field now drawn via small solid-sprite rectangle fallback."
 }
