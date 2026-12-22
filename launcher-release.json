@@ -1,12 +1,12 @@
 {
-  "tag": "build_1.0.26",
-  "file": "Empire-Mobile-RP-build_1.0.26.apk",
-  "sha256": "08a2d887cc92438384379a6b0fc5d37fc17a7359c11a33915020cbe5c112e47b",
+  "tag": "build_1.0.27",
+  "file": "Empire-Mobile-RP-build_1.0.27.apk",
+  "sha256": "a9700884d833d4683ad983edd78758047e0e5e3c0faa6523cd7742b7c2449d23",
   "size": 143120164,
   "parts": [
-    "https://muse.ai/files/1545712895285725/29473020709029710/h3c75eakqdzfsvk4gj8urypm/part-00",
-    "https://muse.ai/files/1545712895285725/1155989300538227/yso6hg3pof20jomm553cn7hf/part-01",
-    "https://muse.ai/files/1545712895285725/2181158992500272/g5h9c2750vzexa1ev8thgzt7/part-02",
-    "https://muse.ai/files/1545712895285725/1134697876236471/a07ld6dljccll5j8pr0l1sbq/part-03"
+    "https://muse.ai/files/1545712895285725/1344739781120170/gmamuh3xyz0u1a54ztxj5cwt/part-00",
+    "https://muse.ai/files/1545712895285725/4809952772570397/8l346x4ly5u7fuy3pu6b4ifl/part-01",
+    "https://muse.ai/files/1545712895285725/1222946033632015/lslo1rbbelx8ifnra2otoz60/part-02",
+    "https://muse.ai/files/1545712895285725/1533141482291688/07155e9qek9wwzm44rcq7d8d/part-03"
   ]
 }
