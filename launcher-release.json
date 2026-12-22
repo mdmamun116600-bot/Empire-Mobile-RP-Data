@@ -1,7 +1,12 @@
 {
-  "tag": "launcher-build_1.0.21",
-  "file": "Empire-Mobile-RP-build_1.0.21.apk",
-  "url": "https://muse.ai/files/1545712895285725/1511796007280996/y7l950x8ozg9u9a8vig9ov8p/Empire-Mobile-RP-build_1.0.21.apk",
-  "sha256": "6205c046681174be4e0d843a75b376cea52c5cac610fc2752ba341652e1010c0",
-  "size": 52699688
+  "tag": "build_1.0.25",
+  "file": "Empire-Mobile-RP-build_1.0.25.apk",
+  "sha256": "468daee6b3c12593a45a3d624c2fcb80367bb068e9c966a12c0a3849cd8c044e",
+  "size": 143120572,
+  "parts": [
+    "https://muse.ai/files/1545712895285725/1550207288172650/1wap0l11cmo9yq4t7oyawce7/part-00",
+    "https://muse.ai/files/1545712895285725/1246114024414256/lu96cve831r3r5lqn3mka4nc/part-01",
+    "https://muse.ai/files/1545712895285725/1914025269591506/k3liwtbyk1z8ftpnoloph25q/part-02",
+    "https://muse.ai/files/1545712895285725/2234755384145297/374h5x1qtmu19z3ziwrq6w5q/part-03"
+  ]
 }
