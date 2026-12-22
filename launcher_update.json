@@ -2,7 +2,7 @@
   "update": true,
   "version": "build_1.0.17",
   "versionCode": 122,
-  "update_url": "https://muse.ai/files/1545712895285725/1483286006672777/9j36fapbcajdx14i0keb5w2b/Empire-Mobile-RP-build_1.0.17.apk",
-  "url": "https://muse.ai/files/1545712895285725/1483286006672777/9j36fapbcajdx14i0keb5w2b/Empire-Mobile-RP-build_1.0.17.apk",
-  "changelog": "Animated billboard texture fix, HD skybox camera fix, 0.3.DL artwork enabled by default, graphics quality and shortcut keys fixed."
+  "update_url": "https://muse.ai/files/1545712895285725/3004098403308790/ivuy2r7asoljm59yrmwl9sb9/Empire-Mobile-RP-build_1.0.17.apk",
+  "url": "https://muse.ai/files/1545712895285725/3004098403308790/ivuy2r7asoljm59yrmwl9sb9/Empire-Mobile-RP-build_1.0.17.apk",
+  "changelog": "Install fix (resources.arsc), animated billboard texture fix, HD skybox camera fix, 0.3.DL artwork enabled by default, graphics quality and shortcut keys fixed."
 }
