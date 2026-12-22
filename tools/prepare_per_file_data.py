@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-import hashlib, json, shutil, urllib.request, zipfile
+import hashlib, json, os, shutil, subprocess, urllib.request, zipfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote, unquote
 
@@ -54,10 +55,26 @@ def merge_additions(kept, seen):
             if k in e: entry[k] = e[k]
         kept.append(entry); seen[e['sha256']] = e['url']
 
+
+def compress_asset(src, asset):
+    """zstd -19 compress unique asset into ASSETS; keep raw if not smaller.
+    Returns (asset_name, compression, download_size)."""
+    raw_size = src.stat().st_size
+    if raw_size > 0:
+        zname = asset + '.zst'; zdest = ASSETS / zname
+        subprocess.run(['zstd','-19','-q','-f','-o',str(zdest),str(src)], check=True)
+        zsize = zdest.stat().st_size
+        if zsize < raw_size:
+            return zname, 'zstd', zsize
+        zdest.unlink()
+    shutil.copy2(src, ASSETS / asset)
+    return asset, '', raw_size
+
 def write_outputs(kept, seen, report):
     kept.sort(key=lambda x: x['path'].lower())
     total = sum(x['size'] for x in kept)
-    manifest = {'version': TAG, 'base_url': BASE, 'total_files': len(kept), 'total_bytes': total, 'files': kept}
+    uniq_dl = sum({x['url']: x.get('download_size', x['size']) for x in kept}.values())
+    manifest = {'version': TAG, 'base_url': BASE, 'total_files': len(kept), 'total_bytes': total, 'total_download_bytes': uniq_dl, 'files': kept}
     (ROOT / 'files_manifest.json').write_text(json.dumps(manifest, indent=2))
     (ROOT / 'version.json').write_text(json.dumps({'version': TAG, 'total_files': len(kept), 'total_bytes': total, 'manifest': 'files_manifest.json'}, indent=2))
     report.update({'release_tag': TAG, 'kept_files': len(kept), 'unique_assets': len(seen), 'total_bytes': total, 'unique_asset_bytes': sum((ASSETS / a).stat().st_size for a in seen.values()), 'largest_files': sorted(kept, key=lambda x: x['size'], reverse=True)[:15], 'release_url': f'https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/tag/{TAG}'})
@@ -69,20 +86,36 @@ def prepare_from_previous_release():
     if ASSETS.exists(): shutil.rmtree(ASSETS)
     ASSETS.mkdir(parents=True)
     kept = []; seen = {}
+    # Pre-compress unique raw assets in parallel (zstd -19 is slow serially).
+    uniq = {}
+    for entry in source['files']:
+        if entry.get('compression'): continue
+        a = unquote(entry['url'].rsplit('/', 1)[-1])
+        if (SOURCE_ASSETS / a).exists(): uniq.setdefault(entry['sha256'], (SOURCE_ASSETS / a, a))
+    with ThreadPoolExecutor(max_workers=os.cpu_count() or 4) as ex:
+        for digest, res in zip(uniq.keys(), ex.map(lambda v: compress_asset(v[0], v[1]), uniq.values())):
+            seen[digest] = res
     for entry in source['files']:
         asset = unquote(entry['url'].rsplit('/', 1)[-1]); src = SOURCE_ASSETS / asset
-        if not src.exists():
-            if entry['path'].startswith('SAMP/'): continue  # additions, merged below
-            raise FileNotFoundError(f"Missing {SOURCE_TAG} asset: {asset}")
         digest = entry['sha256']
-        if 'compression' not in entry and sha256(src) != digest: raise ValueError(f"SHA-256 mismatch for {asset}")
-        if digest not in seen: shutil.copy2(src, ASSETS / asset); seen[digest] = asset
-        e2 = {'path': entry['path'], 'size': entry['size'], 'sha256': digest, 'url': BASE + quote(asset)}
-        for k in ('compression','download_size'):
-            if k in entry: e2[k] = entry[k]
+        if digest in seen:
+            name, comp, dl = seen[digest]
+        else:
+            if not src.exists():
+                # Addition asset (skybox/radar/music) only in files-v2 release:
+                # fetch it from its live public URL.
+                urllib.request.urlretrieve(entry['url'], src)
+            if entry.get('compression'):
+                shutil.copy2(src, ASSETS / asset)
+                name, comp, dl = asset, entry['compression'], entry.get('download_size', src.stat().st_size)
+            else:
+                if sha256(src) != digest: raise ValueError(f"SHA-256 mismatch for {asset}")
+                name, comp, dl = compress_asset(src, asset)
+            seen[digest] = (name, comp, dl)
+        e2 = {'path': entry['path'], 'size': entry['size'], 'sha256': digest, 'url': BASE + quote(name), 'download_size': dl}
+        if comp: e2['compression'] = comp
         kept.append(e2)
-    merge_additions(kept, seen)
-    write_outputs(kept, seen, {'source_release': SOURCE_TAG, 'source_files': len(kept), 'removed_files': 0, 'removed': []})
+    write_outputs(kept, {k: v[0] for k, v in seen.items()}, {'source_release': SOURCE_TAG, 'source_files': len(kept), 'removed_files': 0, 'removed': []})
 
 def main():
     if not ZIP.exists():
