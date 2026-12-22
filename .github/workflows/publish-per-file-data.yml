@@ -34,11 +34,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if ! gh release view files-v1 >/dev/null 2>&1; then
-            gh release create files-v1 --title 'Empire Mobile RP per-file game data v1' \
+          if ! gh release view files-v2 >/dev/null 2>&1; then
+            gh release create files-v2 --title 'Empire Mobile RP per-file game data v1' \
               --notes 'Cleaned per-file resumable game data. Launcher downloads files_manifest.json entries separately.'
           fi
-          find release-assets -type f -print0 | sort -z | xargs -0 -n 25 sh -c 'gh release upload files-v1 --clobber "$@"' sh
+          find release-assets -type f -print0 | sort -z | xargs -0 -n 25 sh -c 'gh release upload files-v2 --clobber "$@"' sh
           if ! gh release view launcher-build_1.0.12 >/dev/null 2>&1; then
             gh release create launcher-build_1.0.12 --title 'Empire Mobile RP build_1.0.12' \
               --notes 'Shortcut key panel, F8 clean screenshot, weapon image button, skybox, per-file resumable download.'
@@ -53,7 +53,7 @@ jobs:
           python3 - <<'PY'
           import json, subprocess
           manifest=json.load(open('files_manifest.json'))
-          out=subprocess.check_output(['gh','release','view','files-v1','--json','assets'],text=True)
+          out=subprocess.check_output(['gh','release','view','files-v2','--json','assets'],text=True)
           assets={a['name']:a['size'] for a in json.loads(out)['assets']}
           from urllib.parse import unquote
           missing=[]
@@ -78,7 +78,7 @@ jobs:
           cat > update.json <<'JSON'
           {
             "update": false,
-            "version": "files-v1",
+            "version": "files-v2",
             "files_manifest": "https://raw.githubusercontent.com/mdmamun116600-bot/Empire-Mobile-RP-Data/main/files_manifest.json"
           }
           JSON
@@ -87,12 +87,12 @@ jobs:
 
           Official game data repository and OTA update manifests for **Empire Roleplay Mobile**.
 
-          - **Per-file game data:** `files_manifest.json` (release `files-v1`)
+          - **Per-file game data:** `files_manifest.json` (release `files-v2`)
           - **Launcher APK update manifest:** `launcher_update.json`
           MD
           git add files_manifest.json launcher_update.json publish-report.json update.json README.md
           if git diff --cached --quiet; then echo 'manifests unchanged'; exit 0; fi
-          git commit -m 'Publish per-file game data manifest files-v1'
+          git commit -m 'Publish per-file game data manifest files-v2'
           git push
       - name: Delete old zip release after verification
         env:
@@ -103,4 +103,4 @@ jobs:
           if gh release view v1.0.0 >/dev/null 2>&1; then
             gh release delete v1.0.0 --cleanup-tag --yes
           fi
-          gh release view files-v1 --json tagName,assets --jq '{tag:.tagName,assets:(.assets|length)}'
+          gh release view files-v2 --json tagName,assets --jq '{tag:.tagName,assets:(.assets|length)}'
