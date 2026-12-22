@@ -1,8 +1,8 @@
 {
   "update": true,
-  "version": "build_1.0.16",
-  "versionCode": 121,
-  "update_url": "https://muse.ai/files/1545712895285725/2703821610114289/uhph1ix3kmhdan8uiu33dmea/Empire-Mobile-RP-build_1.0.16.apk",
-  "url": "https://muse.ai/files/1545712895285725/2703821610114289/uhph1ix3kmhdan8uiu33dmea/Empire-Mobile-RP-build_1.0.16.apk",
-  "changelog": "Shortcut keys fixed (TAB player list, ESC closes only, F/ALT/H/Y/N/G/2/F8), graphics quality (100% render scale, high preset, draw distance), animated billboard blank fix, HD skybox textures bundled in APK, video background loop with sound on/off, fullscreen cutout fix."
+  "version": "build_1.0.17",
+  "versionCode": 122,
+  "update_url": "https://muse.ai/files/1545712895285725/1483286006672777/9j36fapbcajdx14i0keb5w2b/Empire-Mobile-RP-build_1.0.17.apk",
+  "url": "https://muse.ai/files/1545712895285725/1483286006672777/9j36fapbcajdx14i0keb5w2b/Empire-Mobile-RP-build_1.0.17.apk",
+  "changelog": "Animated billboard texture fix, HD skybox camera fix, 0.3.DL artwork enabled by default, graphics quality and shortcut keys fixed."
 }
