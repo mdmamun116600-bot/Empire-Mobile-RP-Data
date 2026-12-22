@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.23",
-  "versionCode": 128,
-  "update_url": "https://muse.ai/files/1545712895285725/1488134574392153/va92ggvujuzv4uxe12oajioe/Empire-Mobile-RP-build_1.0.23.apk",
-  "url": "https://muse.ai/files/1545712895285725/1488134574392153/va92ggvujuzv4uxe12oajioe/Empire-Mobile-RP-build_1.0.23.apk",
+  "version": "build_1.0.24",
+  "versionCode": 129,
+  "update_url": "https://muse.ai/files/1545712895285725/1828629311760448/5eat04jr86emp93q1veubkvm/Empire-Mobile-RP-build_1.0.24.apk",
+  "url": "https://muse.ai/files/1545712895285725/1828629311760448/5eat04jr86emp93q1veubkvm/Empire-Mobile-RP-build_1.0.24.apk",
   "size": 52699688,
-  "sha256": "61a57cdef88a21410fdf92e776c449695b4d6585fd45885977c2c038dc4d9e66",
-  "changelog": "Login screen regression from 1.0.22 fixed: blanket alpha forcing reverted, large transparent glow/spacer textdraws render as before. Bangladesh flag green field now drawn via small solid-sprite rectangle fallback."
+  "sha256": "ba7911eed8d1a4ca98d9e1ff88eedc10e72be8b345fb527191a83c6abfd8297a",
+  "changelog": "Spawn fix: saved 0.3.DL-R1 version from build_1.0.17 migrated back to 0.3.7 (DL join caused blue-void uncontrolled flying), streaming refreshed at final spawn/teleport position, velocity cleared, controllable restored."
 }
