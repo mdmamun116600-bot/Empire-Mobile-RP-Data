@@ -1,8 +1,8 @@
 {
   "update": true,
-  "version": "build_1.0.19",
-  "versionCode": 124,
-  "update_url": "https://muse.ai/files/1545712895285725/1573926498090967/srq5jtw88k7t5ac6tyloz8vd/Empire-Mobile-RP-build_1.0.19.apk",
-  "url": "https://muse.ai/files/1545712895285725/1573926498090967/srq5jtw88k7t5ac6tyloz8vd/Empire-Mobile-RP-build_1.0.19.apk",
-  "changelog": "Fix mapping corruption: object materials are stored before render and restored after, so animated billboard textures no longer spread over shared mapping. HD skybox camera axis fix (clouds)."
+  "version": "build_1.0.20",
+  "versionCode": 125,
+  "update_url": "https://muse.ai/files/1545712895285725/1877843830088970/iecc1tbrm6fgw59h7nrz5035/Empire-Mobile-RP-build_1.0.20.apk",
+  "url": "https://muse.ai/files/1545712895285725/1877843830088970/iecc1tbrm6fgw59h7nrz5035/Empire-Mobile-RP-build_1.0.20.apk",
+  "changelog": "Graphics fix: 8x anisotropic filtering (sharper road/distant textures), texdb preflight before PLAY (missing textures download first instead of black mapping), RenderQueue buffer 1MB to 4MB for heavy mapping, graphics settings in settings.ini."
 }
