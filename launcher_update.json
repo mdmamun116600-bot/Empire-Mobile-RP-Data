@@ -1,8 +1,8 @@
 {
   "update": true,
-  "version": "build_1.0.12",
-  "versionCode": 117,
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/launcher-build_1.0.12/Empire-Mobile-RP-build_1.0.12.apk",
-  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/launcher-build_1.0.12/Empire-Mobile-RP-build_1.0.12.apk",
-  "changelog": "Shortcut key panel, F8 clean screenshot, weapon image button, skybox, per-file resumable game data download."
+  "version": "build_1.0.14",
+  "versionCode": 119,
+  "update_url": "https://muse.ai/files/1545712895285725/4643273525920566/zsnpl9q6rgwekftd2ek845ez/Empire-Mobile-RP-build_1.0.14.apk",
+  "url": "https://muse.ai/files/1545712895285725/4643273525920566/zsnpl9q6rgwekftd2ek845ez/Empire-Mobile-RP-build_1.0.14.apk",
+  "changelog": "HD realistic skybox, shortcut key panel, F8 clean screenshot, weapon image button, per-file resumable game data download."
 }
