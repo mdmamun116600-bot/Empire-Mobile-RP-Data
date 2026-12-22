@@ -7,7 +7,7 @@ ROOT = Path.cwd()
 ZIP = ROOT / 'cache-v1.0.0.zip'
 OUT = ROOT / 'prepared'
 ASSETS = ROOT / 'release-assets'
-TAG = 'files-v1'
+TAG = 'files-v2'
 BASE = f'https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/{TAG}/'
 SKIP_EXACT = {
     'logcat.txt','samp_log.txt','svlog.txt','gta_sa.set','gtasatelem.set',
