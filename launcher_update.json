@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.30",
-  "versionCode": 135,
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.30/Empire-Mobile-RP-build_1.0.30.apk",
-  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.30/Empire-Mobile-RP-build_1.0.30.apk",
-  "size": 143234959,
-  "sha256": "e6e8b1ed75919e9ace7e2c8f3924f187b1db0f661c943ed139a3ac86800f2aed",
-  "changelog": "Glass design: Home, Settings and Support in one frosted-glass system, text logo only, PLAY only on Home, no IP in Support. Settings: check game files, storage, clear cache, custom mod, reset. Support: Discord, report bug, FAQ, send log, copy device info. 32-bit + arm64."
+  "version": "build_1.0.31",
+  "versionCode": 136,
+  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.31/Empire-Mobile-RP-build_1.0.31.apk",
+  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.31/Empire-Mobile-RP-build_1.0.31.apk",
+  "size": 143193951,
+  "sha256": "efa055baef9bff1b5f93cce427a59ceb9ad9123a12a942fb38ceda7d0c9d0b24",
+  "changelog": "Crash fix: back to the proven 1.0.29 class set, no shadowed duplicate classes. New Home, Settings and Support in one dark glass system: centred Empire logo, social pill, glass server card, white PLAY pill on Home only, bottom capsule nav with raised Support button, no IP anywhere. 32-bit + arm64."
 }
