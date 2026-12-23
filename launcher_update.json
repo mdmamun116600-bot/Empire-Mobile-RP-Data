@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.29",
-  "versionCode": 134,
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.29/Empire-Mobile-RP-build_1.0.29.apk",
-  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.29/Empire-Mobile-RP-build_1.0.29.apk",
-  "size": 143181663,
-  "sha256": "f8a4586d0efc70446d01a6eb8f6007f99c45cb22049dfdf6398a94a181eb6ccf",
-  "changelog": "Settings page: check game files, storage, clear cache, send log, copy device info, reset settings, custom mod toggle. Crash log capture. City crash fixes: attached object IsAdded null guard, object destructor use-after-free fix. 32-bit + arm64."
+  "version": "build_1.0.30",
+  "versionCode": 135,
+  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.30/Empire-Mobile-RP-build_1.0.30.apk",
+  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.30/Empire-Mobile-RP-build_1.0.30.apk",
+  "size": 143234959,
+  "sha256": "e6e8b1ed75919e9ace7e2c8f3924f187b1db0f661c943ed139a3ac86800f2aed",
+  "changelog": "Glass design: Home, Settings and Support in one frosted-glass system, text logo only, PLAY only on Home, no IP in Support. Settings: check game files, storage, clear cache, custom mod, reset. Support: Discord, report bug, FAQ, send log, copy device info. 32-bit + arm64."
 }
