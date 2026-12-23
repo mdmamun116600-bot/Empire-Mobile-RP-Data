@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.34",
-  "versionCode": 139,
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.34/Empire-Mobile-RP-build_1.0.34.apk",
-  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.34/Empire-Mobile-RP-build_1.0.34.apk",
-  "size": 143087046,
-  "sha256": "e0c8eede04f35e6a8ac06dd9332d5ce7861cc74182400ef8ae380fd026ebb0ed",
-  "changelog": "Native crash fix: rebuilt libsamp.so (arm64 + 32-bit) from current source. CPhysical::IsAdded now null/sanity-checks m_pMovingList before dereferencing (was SIGSEGV in ProcessAttach with old pre-fix .so repackaged in 1.0.28-1.0.33). ProcessAttach hierarchy/matrix guards added. Crash log bundle now contains only the current session (logcat cleared at start, pid+session-time filtered, old crash files excluded). Design unchanged from 1.0.33."
+  "version": "build_1.0.35",
+  "versionCode": 140,
+  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.35/Empire-Mobile-RP-build_1.0.35.apk",
+  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.35/Empire-Mobile-RP-build_1.0.35.apk",
+  "size": 143124260,
+  "sha256": "82c322891e9898420c39cf02a0ef6518e0edebf0ceafbb158beaea3992dd4615",
+  "changelog": "Rollback to known-good build_1.0.28 content (AttachEdit UI, toys visible). Only version bumped to 1.0.35. Fixes launch crash in 1.0.34."
 }
