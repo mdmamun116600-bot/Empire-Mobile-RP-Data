@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.33",
-  "versionCode": 138,
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.33/Empire-Mobile-RP-build_1.0.33.apk",
-  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.33/Empire-Mobile-RP-build_1.0.33.apk",
-  "size": 143078796,
-  "sha256": "7cf5f8bf25493421bdf527cc49f2c1b7867a51c15bf270e6679fc91b735a9660",
-  "changelog": "Back to build_1.0.28 home/design exactly (glass/Settings redesign removed). Only added: crash log capture with small LOG button on home (tap = Copy/Send log, long-press = copy). Duplicate classes across dex removed (0 duplicates). 32-bit + arm64."
+  "version": "build_1.0.34",
+  "versionCode": 139,
+  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.34/Empire-Mobile-RP-build_1.0.34.apk",
+  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.34/Empire-Mobile-RP-build_1.0.34.apk",
+  "size": 143087046,
+  "sha256": "e0c8eede04f35e6a8ac06dd9332d5ce7861cc74182400ef8ae380fd026ebb0ed",
+  "changelog": "Native crash fix: rebuilt libsamp.so (arm64 + 32-bit) from current source. CPhysical::IsAdded now null/sanity-checks m_pMovingList before dereferencing (was SIGSEGV in ProcessAttach with old pre-fix .so repackaged in 1.0.28-1.0.33). ProcessAttach hierarchy/matrix guards added. Crash log bundle now contains only the current session (logcat cleared at start, pid+session-time filtered, old crash files excluded). Design unchanged from 1.0.33."
 }
