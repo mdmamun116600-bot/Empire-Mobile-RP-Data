@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.32",
-  "versionCode": 137,
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.32/Empire-Mobile-RP-build_1.0.32.apk",
-  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.32/Empire-Mobile-RP-build_1.0.32.apk",
-  "size": 143230756,
-  "sha256": "a1c005989429e4c2f6f6ce011579d4f2fae75b40e3267fa8ec6050949b9746d2",
-  "changelog": "Tap crash fix: all app classes recompiled together in one consistent dex, duplicate MainActivity dex removed. Centre button is PLAY, server status line at top, Home left Settings right. 32-bit + arm64."
+  "version": "build_1.0.33",
+  "versionCode": 138,
+  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.33/Empire-Mobile-RP-build_1.0.33.apk",
+  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.33/Empire-Mobile-RP-build_1.0.33.apk",
+  "size": 143078796,
+  "sha256": "7cf5f8bf25493421bdf527cc49f2c1b7867a51c15bf270e6679fc91b735a9660",
+  "changelog": "Back to build_1.0.28 home/design exactly (glass/Settings redesign removed). Only added: crash log capture with small LOG button on home (tap = Copy/Send log, long-press = copy). Duplicate classes across dex removed (0 duplicates). 32-bit + arm64."
 }
