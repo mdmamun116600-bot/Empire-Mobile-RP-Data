@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.31",
-  "versionCode": 136,
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.31/Empire-Mobile-RP-build_1.0.31.apk",
-  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.31/Empire-Mobile-RP-build_1.0.31.apk",
-  "size": 143193951,
-  "sha256": "efa055baef9bff1b5f93cce427a59ceb9ad9123a12a942fb38ceda7d0c9d0b24",
-  "changelog": "Crash fix: back to the proven 1.0.29 class set, no shadowed duplicate classes. New Home, Settings and Support in one dark glass system: centred Empire logo, social pill, glass server card, white PLAY pill on Home only, bottom capsule nav with raised Support button, no IP anywhere. 32-bit + arm64."
+  "version": "build_1.0.32",
+  "versionCode": 137,
+  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.32/Empire-Mobile-RP-build_1.0.32.apk",
+  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.32/Empire-Mobile-RP-build_1.0.32.apk",
+  "size": 143230756,
+  "sha256": "a1c005989429e4c2f6f6ce011579d4f2fae75b40e3267fa8ec6050949b9746d2",
+  "changelog": "Tap crash fix: all app classes recompiled together in one consistent dex, duplicate MainActivity dex removed. Centre button is PLAY, server status line at top, Home left Settings right. 32-bit + arm64."
 }
