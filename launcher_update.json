@@ -1,10 +1,10 @@
 {
   "update": true,
-  "version": "build_1.0.28",
-  "versionCode": 133,
-  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.28/Empire-Mobile-RP-build_1.0.28.apk",
-  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.28/Empire-Mobile-RP-build_1.0.28.apk",
-  "size": 143124260,
-  "sha256": "5acc3d77138ac5bb93b545ebf8fcaa513ba864c622ce1197d4313ff3cd4dc69c",
-  "changelog": "AttachEdit UI added: Edit object list, -/+ adjust, CANCEL/SAVE. Toys/bandana attached objects preload model and stay in render list so they are visible. 32-bit + arm64."
+  "version": "build_1.0.29",
+  "versionCode": 134,
+  "update_url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.29/Empire-Mobile-RP-build_1.0.29.apk",
+  "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/build_1.0.29/Empire-Mobile-RP-build_1.0.29.apk",
+  "size": 143181663,
+  "sha256": "f8a4586d0efc70446d01a6eb8f6007f99c45cb22049dfdf6398a94a181eb6ccf",
+  "changelog": "Settings page: check game files, storage, clear cache, send log, copy device info, reset settings, custom mod toggle. Crash log capture. City crash fixes: attached object IsAdded null guard, object destructor use-after-free fix. 32-bit + arm64."
 }
