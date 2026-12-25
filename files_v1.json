@@ -1,0 +1,2344 @@
+{
+  "files": [
+    {
+      "name": "Adjustable.cfg",
+      "path": "Adjustable.cfg",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Adjustable.cfg",
+      "size": 154
+    },
+    {
+      "name": "anim.img",
+      "path": "anim/anim.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/anim__anim.img",
+      "size": 10942464
+    },
+    {
+      "name": "ped.ifp",
+      "path": "anim/ped.ifp",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/anim__ped.ifp",
+      "size": 1433248
+    },
+    {
+      "name": "AudioEventHistory.txt",
+      "path": "audio/CONFIG/AudioEventHistory.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__CONFIG__AudioEventHistory.txt",
+      "size": 114056
+    },
+    {
+      "name": "BankLkup.dat",
+      "path": "audio/CONFIG/BankLkup.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__CONFIG__BankLkup.dat",
+      "size": 8520
+    },
+    {
+      "name": "BankSlot.dat",
+      "path": "audio/CONFIG/BankSlot.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__CONFIG__BankSlot.dat",
+      "size": 216902
+    },
+    {
+      "name": "EventVol.dat",
+      "path": "audio/CONFIG/EventVol.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__CONFIG__EventVol.dat",
+      "size": 45402
+    },
+    {
+      "name": "PakFiles.dat",
+      "path": "audio/CONFIG/PakFiles.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__CONFIG__PakFiles.dat",
+      "size": 468
+    },
+    {
+      "name": "SOUNDINF.DAT",
+      "path": "audio/CONFIG/SOUNDINF.DAT",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__CONFIG__SOUNDINF.DAT",
+      "size": 746760
+    },
+    {
+      "name": "StrmPaks.dat",
+      "path": "audio/CONFIG/StrmPaks.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__CONFIG__StrmPaks.dat",
+      "size": 272
+    },
+    {
+      "name": "TrakLkup.dat",
+      "path": "audio/CONFIG/TrakLkup.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__CONFIG__TrakLkup.dat",
+      "size": 23064
+    },
+    {
+      "name": "TRKHEAD.DAT",
+      "path": "audio/CONFIG/TRKHEAD.DAT",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__CONFIG__TRKHEAD.DAT",
+      "size": 15506696
+    },
+    {
+      "name": "FEET.osw",
+      "path": "audio/SFX/FEET.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__FEET.osw",
+      "size": 138118
+    },
+    {
+      "name": "FEET.osw.idx",
+      "path": "audio/SFX/FEET.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__FEET.osw.idx",
+      "size": 1220
+    },
+    {
+      "name": "GENRL.osw",
+      "path": "audio/SFX/GENRL.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__GENRL.osw",
+      "size": 9362373
+    },
+    {
+      "name": "GENRL.osw.idx",
+      "path": "audio/SFX/GENRL.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__GENRL.osw.idx",
+      "size": 20868
+    },
+    {
+      "name": "PAIN_5FA.osw",
+      "path": "audio/SFX/PAIN_5FA.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__PAIN_5FA.osw",
+      "size": 3247335
+    },
+    {
+      "name": "PAIN_5FA.osw.idx",
+      "path": "audio/SFX/PAIN_5FA.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__PAIN_5FA.osw.idx",
+      "size": 12836
+    },
+    {
+      "name": "SCRIPT.osw",
+      "path": "audio/SFX/SCRIPT.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__SCRIPT.osw",
+      "size": 99239609
+    },
+    {
+      "name": "SCRIPT.osw.idx",
+      "path": "audio/SFX/SCRIPT.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__SCRIPT.osw.idx",
+      "size": 219236
+    },
+    {
+      "name": "SPC_5FEA.osw",
+      "path": "audio/SFX/SPC_5FEA.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__SPC_5FEA.osw",
+      "size": 40734626
+    },
+    {
+      "name": "SPC_5FEA.osw.idx",
+      "path": "audio/SFX/SPC_5FEA.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__SPC_5FEA.osw.idx",
+      "size": 116644
+    },
+    {
+      "name": "SPC_5FFA.osw",
+      "path": "audio/SFX/SPC_5FFA.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__SPC_5FFA.osw",
+      "size": 35259227
+    },
+    {
+      "name": "SPC_5FFA.osw.idx",
+      "path": "audio/SFX/SPC_5FFA.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__SPC_5FFA.osw.idx",
+      "size": 87716
+    },
+    {
+      "name": "SPC_5FGA.osw.idx",
+      "path": "audio/SFX/SPC_5FGA.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__SPC_5FGA.osw.idx",
+      "size": 999492
+    },
+    {
+      "name": "SPC_5FNA.osw",
+      "path": "audio/SFX/SPC_5FNA.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__SPC_5FNA.osw",
+      "size": 394340
+    },
+    {
+      "name": "SPC_5FPA.osw",
+      "path": "audio/SFX/SPC_5FPA.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__SPC_5FPA.osw",
+      "size": 45319767
+    },
+    {
+      "name": "SPC_5FPA.osw.idx",
+      "path": "audio/SFX/SPC_5FPA.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__SFX__SPC_5FPA.osw.idx",
+      "size": 131460
+    },
+    {
+      "name": "AA.osw",
+      "path": "audio/STREAMS/AA.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__AA.osw",
+      "size": 15462
+    },
+    {
+      "name": "AA.osw.idx",
+      "path": "audio/STREAMS/AA.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__AA.osw.idx",
+      "size": 1522
+    },
+    {
+      "name": "ADVERTS.osw",
+      "path": "audio/STREAMS/ADVERTS.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__ADVERTS.osw",
+      "size": 3516982
+    },
+    {
+      "name": "ADVERTS.osw.idx",
+      "path": "audio/STREAMS/ADVERTS.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__ADVERTS.osw.idx",
+      "size": 1591
+    },
+    {
+      "name": "AMBIENCE.osw",
+      "path": "audio/STREAMS/AMBIENCE.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__AMBIENCE.osw",
+      "size": 22719112
+    },
+    {
+      "name": "AMBIENCE.osw.idx",
+      "path": "audio/STREAMS/AMBIENCE.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__AMBIENCE.osw.idx",
+      "size": 924
+    },
+    {
+      "name": "BEATS.osw",
+      "path": "audio/STREAMS/BEATS.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__BEATS.osw",
+      "size": 9415375
+    },
+    {
+      "name": "BEATS.osw.idx",
+      "path": "audio/STREAMS/BEATS.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__BEATS.osw.idx",
+      "size": 234
+    },
+    {
+      "name": "CH.osw.idx",
+      "path": "audio/STREAMS/CH.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__CH.osw.idx",
+      "size": 2994
+    },
+    {
+      "name": "CO.osw.idx",
+      "path": "audio/STREAMS/CO.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__CO.osw.idx",
+      "size": 3569
+    },
+    {
+      "name": "CR.osw.idx",
+      "path": "audio/STREAMS/CR.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__CR.osw.idx",
+      "size": 3592
+    },
+    {
+      "name": "CUTSCENE.osw",
+      "path": "audio/STREAMS/CUTSCENE.osw",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__CUTSCENE.osw",
+      "size": 301175
+    },
+    {
+      "name": "CUTSCENE.osw.idx",
+      "path": "audio/STREAMS/CUTSCENE.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__CUTSCENE.osw.idx",
+      "size": 3247
+    },
+    {
+      "name": "DS.osw.idx",
+      "path": "audio/STREAMS/DS.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__DS.osw.idx",
+      "size": 4121
+    },
+    {
+      "name": "HC.osw.idx",
+      "path": "audio/STREAMS/HC.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__HC.osw.idx",
+      "size": 2649
+    },
+    {
+      "name": "MH.osw.idx",
+      "path": "audio/STREAMS/MH.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__MH.osw.idx",
+      "size": 3500
+    },
+    {
+      "name": "MR.osw.idx",
+      "path": "audio/STREAMS/MR.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__MR.osw.idx",
+      "size": 3385
+    },
+    {
+      "name": "NJ.osw.idx",
+      "path": "audio/STREAMS/NJ.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__NJ.osw.idx",
+      "size": 2994
+    },
+    {
+      "name": "RE.osw.idx",
+      "path": "audio/STREAMS/RE.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__RE.osw.idx",
+      "size": 3707
+    },
+    {
+      "name": "RG.osw.idx",
+      "path": "audio/STREAMS/RG.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__RG.osw.idx",
+      "size": 3914
+    },
+    {
+      "name": "TK.osw.idx",
+      "path": "audio/STREAMS/TK.osw.idx",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/audio__STREAMS__TK.osw.idx",
+      "size": 2327
+    },
+    {
+      "name": "CINFO.BIN",
+      "path": "CINFO.BIN",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/CINFO.BIN",
+      "size": 634084
+    },
+    {
+      "name": "360Default1280x720.cfg",
+      "path": "data/360Default1280x720.cfg",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__360Default1280x720.cfg",
+      "size": 10898
+    },
+    {
+      "name": "360Default960x720.cfg",
+      "path": "data/360Default960x720.cfg",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__360Default960x720.cfg",
+      "size": 10888
+    },
+    {
+      "name": "animgrp.dat",
+      "path": "data/animgrp.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__animgrp.dat",
+      "size": 3096
+    },
+    {
+      "name": "ar_5Fstats.dat",
+      "path": "data/ar_5Fstats.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__ar_5Fstats.dat",
+      "size": 3593
+    },
+    {
+      "name": "carcols.dat",
+      "path": "data/carcols.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__carcols.dat",
+      "size": 15361
+    },
+    {
+      "name": "cargrp.dat",
+      "path": "data/cargrp.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__cargrp.dat",
+      "size": 3963
+    },
+    {
+      "name": "carmods.dat",
+      "path": "data/carmods.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__carmods.dat",
+      "size": 9110
+    },
+    {
+      "name": "clothes.dat",
+      "path": "data/clothes.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__clothes.dat",
+      "size": 5317
+    },
+    {
+      "name": "Cop.ped",
+      "path": "data/Decision/Allowed/Cop.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__Cop.ped",
+      "size": 4908
+    },
+    {
+      "name": "Fireman.ped",
+      "path": "data/Decision/Allowed/Fireman.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__Fireman.ped",
+      "size": 4435
+    },
+    {
+      "name": "GangMbr.ped",
+      "path": "data/Decision/Allowed/GangMbr.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__GangMbr.ped",
+      "size": 6194
+    },
+    {
+      "name": "Indoors.ped",
+      "path": "data/Decision/Allowed/Indoors.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__Indoors.ped",
+      "size": 2809
+    },
+    {
+      "name": "MISSION.grp",
+      "path": "data/Decision/Allowed/MISSION.grp",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__MISSION.grp",
+      "size": 2758
+    },
+    {
+      "name": "m_5Fempty.ped",
+      "path": "data/Decision/Allowed/m_5Fempty.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__m_5Fempty.ped",
+      "size": 982
+    },
+    {
+      "name": "m_5Fnorm.ped",
+      "path": "data/Decision/Allowed/m_5Fnorm.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__m_5Fnorm.ped",
+      "size": 4142
+    },
+    {
+      "name": "m_5Fplyr.ped",
+      "path": "data/Decision/Allowed/m_5Fplyr.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__m_5Fplyr.ped",
+      "size": 2000
+    },
+    {
+      "name": "m_5Fsteal.ped",
+      "path": "data/Decision/Allowed/m_5Fsteal.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__m_5Fsteal.ped",
+      "size": 3663
+    },
+    {
+      "name": "m_5Ftough.ped",
+      "path": "data/Decision/Allowed/m_5Ftough.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__m_5Ftough.ped",
+      "size": 3980
+    },
+    {
+      "name": "m_5Fweak.ped",
+      "path": "data/Decision/Allowed/m_5Fweak.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__m_5Fweak.ped",
+      "size": 4062
+    },
+    {
+      "name": "RANDOM.grp",
+      "path": "data/Decision/Allowed/RANDOM.grp",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__RANDOM.grp",
+      "size": 4623
+    },
+    {
+      "name": "RANDOM2.grp",
+      "path": "data/Decision/Allowed/RANDOM2.grp",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__RANDOM2.grp",
+      "size": 4623
+    },
+    {
+      "name": "R_5FNorm.ped",
+      "path": "data/Decision/Allowed/R_5FNorm.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__R_5FNorm.ped",
+      "size": 6450
+    },
+    {
+      "name": "R_5FTough.ped",
+      "path": "data/Decision/Allowed/R_5FTough.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__R_5FTough.ped",
+      "size": 6378
+    },
+    {
+      "name": "R_5FWeak.ped",
+      "path": "data/Decision/Allowed/R_5FWeak.ped",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__Allowed__R_5FWeak.ped",
+      "size": 6289
+    },
+    {
+      "name": "PedEvent.txt",
+      "path": "data/Decision/PedEvent.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__Decision__PedEvent.txt",
+      "size": 1298
+    },
+    {
+      "name": "default.dat",
+      "path": "data/default.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__default.dat",
+      "size": 577
+    },
+    {
+      "name": "default.ide",
+      "path": "data/default.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__default.ide",
+      "size": 4679
+    },
+    {
+      "name": "fonts.dat",
+      "path": "data/fonts.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__fonts.dat",
+      "size": 3576
+    },
+    {
+      "name": "furnitur.dat",
+      "path": "data/furnitur.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__furnitur.dat",
+      "size": 16480
+    },
+    {
+      "name": "gridref.dat",
+      "path": "data/gridref.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__gridref.dat",
+      "size": 1498
+    },
+    {
+      "name": "gta.dat",
+      "path": "data/gta.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__gta.dat",
+      "size": 3776
+    },
+    {
+      "name": "handling.cfg",
+      "path": "data/handling.cfg",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__handling.cfg",
+      "size": 64532
+    },
+    {
+      "name": "info.zon",
+      "path": "data/info.zon",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__info.zon",
+      "size": 28139
+    },
+    {
+      "name": "map.zon",
+      "path": "data/map.zon",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__map.zon",
+      "size": 436
+    },
+    {
+      "name": "Audiozon.ipl",
+      "path": "data/maps/Audiozon.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__Audiozon.ipl",
+      "size": 10802
+    },
+    {
+      "name": "blocke.IDE",
+      "path": "data/maps/blocke.IDE",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__blocke.IDE",
+      "size": 10069
+    },
+    {
+      "name": "blocke.IPL",
+      "path": "data/maps/blocke.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__blocke.IPL",
+      "size": 323597
+    },
+    {
+      "name": "countn2.ide",
+      "path": "data/maps/country/countn2.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__countn2.ide",
+      "size": 35439
+    },
+    {
+      "name": "countn2.ipl",
+      "path": "data/maps/country/countn2.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__countn2.ipl",
+      "size": 41665
+    },
+    {
+      "name": "countrye.ide",
+      "path": "data/maps/country/countrye.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__countrye.ide",
+      "size": 34529
+    },
+    {
+      "name": "countrye.ipl",
+      "path": "data/maps/country/countrye.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__countrye.ipl",
+      "size": 49301
+    },
+    {
+      "name": "countryN.ide",
+      "path": "data/maps/country/countryN.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__countryN.ide",
+      "size": 11308
+    },
+    {
+      "name": "countryN.ipl",
+      "path": "data/maps/country/countryN.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__countryN.ipl",
+      "size": 14407
+    },
+    {
+      "name": "countryS.ide",
+      "path": "data/maps/country/countryS.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__countryS.ide",
+      "size": 18450
+    },
+    {
+      "name": "countryS.ipl",
+      "path": "data/maps/country/countryS.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__countryS.ipl",
+      "size": 33835
+    },
+    {
+      "name": "countryW.ide",
+      "path": "data/maps/country/countryW.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__countryW.ide",
+      "size": 19704
+    },
+    {
+      "name": "countryw.ipl",
+      "path": "data/maps/country/countryw.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__countryw.ipl",
+      "size": 35057
+    },
+    {
+      "name": "counxref.ide",
+      "path": "data/maps/country/counxref.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__country__counxref.ide",
+      "size": 8494
+    },
+    {
+      "name": "CR1.IDE",
+      "path": "data/maps/CR1.IDE",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR1.IDE",
+      "size": 13919
+    },
+    {
+      "name": "CR1.IPL",
+      "path": "data/maps/CR1.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR1.IPL",
+      "size": 26731
+    },
+    {
+      "name": "CR10.IDE",
+      "path": "data/maps/CR10.IDE",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR10.IDE",
+      "size": 472
+    },
+    {
+      "name": "CR10.IPL",
+      "path": "data/maps/CR10.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR10.IPL",
+      "size": 192971
+    },
+    {
+      "name": "CR11.ide",
+      "path": "data/maps/CR11.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR11.ide",
+      "size": 114987
+    },
+    {
+      "name": "CR11.IPL",
+      "path": "data/maps/CR11.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR11.IPL",
+      "size": 253536
+    },
+    {
+      "name": "CR12.ide",
+      "path": "data/maps/CR12.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR12.ide",
+      "size": 14690
+    },
+    {
+      "name": "CR12.IPL",
+      "path": "data/maps/CR12.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR12.IPL",
+      "size": 29318
+    },
+    {
+      "name": "CR14.IDE",
+      "path": "data/maps/CR14.IDE",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR14.IDE",
+      "size": 44775
+    },
+    {
+      "name": "CR14.IPL",
+      "path": "data/maps/CR14.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR14.IPL",
+      "size": 127681
+    },
+    {
+      "name": "CR2.ide",
+      "path": "data/maps/CR2.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR2.ide",
+      "size": 12164
+    },
+    {
+      "name": "CR2.IPL",
+      "path": "data/maps/CR2.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR2.IPL",
+      "size": 18597
+    },
+    {
+      "name": "CR3.ide",
+      "path": "data/maps/CR3.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR3.ide",
+      "size": 7704
+    },
+    {
+      "name": "CR3.IPL",
+      "path": "data/maps/CR3.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR3.IPL",
+      "size": 12747
+    },
+    {
+      "name": "CR4.IDE",
+      "path": "data/maps/CR4.IDE",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR4.IDE",
+      "size": 13712
+    },
+    {
+      "name": "CR4.IPL",
+      "path": "data/maps/CR4.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR4.IPL",
+      "size": 19462
+    },
+    {
+      "name": "CR5.IDE",
+      "path": "data/maps/CR5.IDE",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR5.IDE",
+      "size": 10119
+    },
+    {
+      "name": "CR5.IPL",
+      "path": "data/maps/CR5.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR5.IPL",
+      "size": 10029
+    },
+    {
+      "name": "CR6.ide",
+      "path": "data/maps/CR6.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR6.ide",
+      "size": 3065
+    },
+    {
+      "name": "CR6.IPL",
+      "path": "data/maps/CR6.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR6.IPL",
+      "size": 19848
+    },
+    {
+      "name": "CR7.IDE",
+      "path": "data/maps/CR7.IDE",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR7.IDE",
+      "size": 2821
+    },
+    {
+      "name": "CR7.IPL",
+      "path": "data/maps/CR7.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR7.IPL",
+      "size": 3620
+    },
+    {
+      "name": "CR8.IDE",
+      "path": "data/maps/CR8.IDE",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR8.IDE",
+      "size": 55449
+    },
+    {
+      "name": "CR8.IPL",
+      "path": "data/maps/CR8.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR8.IPL",
+      "size": 257267
+    },
+    {
+      "name": "CR9.IDE",
+      "path": "data/maps/CR9.IDE",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR9.IDE",
+      "size": 1008
+    },
+    {
+      "name": "CR9.IPL",
+      "path": "data/maps/CR9.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__CR9.IPL",
+      "size": 140699
+    },
+    {
+      "name": "cull.ipl",
+      "path": "data/maps/cull.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__cull.ipl",
+      "size": 104318
+    },
+    {
+      "name": "derevopidr.IPL",
+      "path": "data/maps/derevopidr.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__derevopidr.IPL",
+      "size": 53218
+    },
+    {
+      "name": "barriers.ide",
+      "path": "data/maps/generic/barriers.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__generic__barriers.ide",
+      "size": 1437
+    },
+    {
+      "name": "dynamic.ide",
+      "path": "data/maps/generic/dynamic.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__generic__dynamic.ide",
+      "size": 4611
+    },
+    {
+      "name": "dynamic2.ide",
+      "path": "data/maps/generic/dynamic2.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__generic__dynamic2.ide",
+      "size": 10510
+    },
+    {
+      "name": "multiobj.ide",
+      "path": "data/maps/generic/multiobj.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__generic__multiobj.ide",
+      "size": 5020
+    },
+    {
+      "name": "procobj.ide",
+      "path": "data/maps/generic/procobj.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__generic__procobj.ide",
+      "size": 4755
+    },
+    {
+      "name": "vegepart.ide",
+      "path": "data/maps/generic/vegepart.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__generic__vegepart.ide",
+      "size": 8062
+    },
+    {
+      "name": "gorod10.IPL",
+      "path": "data/maps/gorod10.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__gorod10.IPL",
+      "size": 185212
+    },
+    {
+      "name": "gen_5Fint1.ide",
+      "path": "data/maps/interior/gen_5Fint1.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fint1.ide",
+      "size": 2747
+    },
+    {
+      "name": "gen_5Fint1.ipl",
+      "path": "data/maps/interior/gen_5Fint1.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fint1.ipl",
+      "size": 21074
+    },
+    {
+      "name": "gen_5Fint2.ide",
+      "path": "data/maps/interior/gen_5Fint2.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fint2.ide",
+      "size": 10941
+    },
+    {
+      "name": "gen_5Fint2.ipl",
+      "path": "data/maps/interior/gen_5Fint2.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fint2.ipl",
+      "size": 1683
+    },
+    {
+      "name": "gen_5Fint3.ide",
+      "path": "data/maps/interior/gen_5Fint3.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fint3.ide",
+      "size": 3252
+    },
+    {
+      "name": "gen_5Fint3.ipl",
+      "path": "data/maps/interior/gen_5Fint3.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fint3.ipl",
+      "size": 2091
+    },
+    {
+      "name": "gen_5Fint4.ide",
+      "path": "data/maps/interior/gen_5Fint4.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fint4.ide",
+      "size": 2323
+    },
+    {
+      "name": "gen_5Fint4.ipl",
+      "path": "data/maps/interior/gen_5Fint4.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fint4.ipl",
+      "size": 1185
+    },
+    {
+      "name": "gen_5Fint5.ide",
+      "path": "data/maps/interior/gen_5Fint5.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fint5.ide",
+      "size": 4682
+    },
+    {
+      "name": "gen_5Fint5.ipl",
+      "path": "data/maps/interior/gen_5Fint5.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fint5.ipl",
+      "size": 2988
+    },
+    {
+      "name": "gen_5Fintb.ide",
+      "path": "data/maps/interior/gen_5Fintb.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fintb.ide",
+      "size": 5459
+    },
+    {
+      "name": "gen_5Fintb.ipl",
+      "path": "data/maps/interior/gen_5Fintb.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__gen_5Fintb.ipl",
+      "size": 1626
+    },
+    {
+      "name": "int_5Fcont.ide",
+      "path": "data/maps/interior/int_5Fcont.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__int_5Fcont.ide",
+      "size": 385
+    },
+    {
+      "name": "int_5Fcont.ipl",
+      "path": "data/maps/interior/int_5Fcont.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__int_5Fcont.ipl",
+      "size": 910
+    },
+    {
+      "name": "int_5FLA.ide",
+      "path": "data/maps/interior/int_5FLA.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__int_5FLA.ide",
+      "size": 6004
+    },
+    {
+      "name": "int_5FLA.ipl",
+      "path": "data/maps/interior/int_5FLA.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__int_5FLA.ipl",
+      "size": 1312
+    },
+    {
+      "name": "int_5FSF.ide",
+      "path": "data/maps/interior/int_5FSF.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__int_5FSF.ide",
+      "size": 1260
+    },
+    {
+      "name": "int_5FSF.ipl",
+      "path": "data/maps/interior/int_5FSF.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__int_5FSF.ipl",
+      "size": 1334
+    },
+    {
+      "name": "int_5Fveg.ide",
+      "path": "data/maps/interior/int_5Fveg.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__int_5Fveg.ide",
+      "size": 4684
+    },
+    {
+      "name": "int_5Fveg.ipl",
+      "path": "data/maps/interior/int_5Fveg.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__int_5Fveg.ipl",
+      "size": 5299
+    },
+    {
+      "name": "propext.ide",
+      "path": "data/maps/interior/propext.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__propext.ide",
+      "size": 2340
+    },
+    {
+      "name": "props.ide",
+      "path": "data/maps/interior/props.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__props.ide",
+      "size": 26326
+    },
+    {
+      "name": "props2.ide",
+      "path": "data/maps/interior/props2.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__props2.ide",
+      "size": 21174
+    },
+    {
+      "name": "savehous.ide",
+      "path": "data/maps/interior/savehous.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__savehous.ide",
+      "size": 1724
+    },
+    {
+      "name": "savehous.ipl",
+      "path": "data/maps/interior/savehous.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__savehous.ipl",
+      "size": 2959
+    },
+    {
+      "name": "stadint.ide",
+      "path": "data/maps/interior/stadint.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__stadint.ide",
+      "size": 2851
+    },
+    {
+      "name": "stadint.ipl",
+      "path": "data/maps/interior/stadint.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__interior__stadint.ipl",
+      "size": 6299
+    },
+    {
+      "name": "LAe.ide",
+      "path": "data/maps/LA/LAe.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAe.ide",
+      "size": 12249
+    },
+    {
+      "name": "LAe.ipl",
+      "path": "data/maps/LA/LAe.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAe.ipl",
+      "size": 27328
+    },
+    {
+      "name": "LAe2.ide",
+      "path": "data/maps/LA/LAe2.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAe2.ide",
+      "size": 21907
+    },
+    {
+      "name": "LAe2.ipl",
+      "path": "data/maps/LA/LAe2.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAe2.ipl",
+      "size": 33651
+    },
+    {
+      "name": "LAhills.ide",
+      "path": "data/maps/LA/LAhills.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAhills.ide",
+      "size": 10601
+    },
+    {
+      "name": "LAhills.ipl",
+      "path": "data/maps/LA/LAhills.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAhills.ipl",
+      "size": 34506
+    },
+    {
+      "name": "LAn.ide",
+      "path": "data/maps/LA/LAn.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAn.ide",
+      "size": 11107
+    },
+    {
+      "name": "LAn.ipl",
+      "path": "data/maps/LA/LAn.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAn.ipl",
+      "size": 14264
+    },
+    {
+      "name": "LAn2.ide",
+      "path": "data/maps/LA/LAn2.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAn2.ide",
+      "size": 9565
+    },
+    {
+      "name": "LAn2.ipl",
+      "path": "data/maps/LA/LAn2.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAn2.ipl",
+      "size": 13185
+    },
+    {
+      "name": "LAs.ide",
+      "path": "data/maps/LA/LAs.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAs.ide",
+      "size": 12575
+    },
+    {
+      "name": "LAs.ipl",
+      "path": "data/maps/LA/LAs.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAs.ipl",
+      "size": 22414
+    },
+    {
+      "name": "LAs2.ide",
+      "path": "data/maps/LA/LAs2.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAs2.ide",
+      "size": 12364
+    },
+    {
+      "name": "LAs2.ipl",
+      "path": "data/maps/LA/LAs2.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAs2.ipl",
+      "size": 38441
+    },
+    {
+      "name": "LAw.ide",
+      "path": "data/maps/LA/LAw.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAw.ide",
+      "size": 9412
+    },
+    {
+      "name": "LAw.ipl",
+      "path": "data/maps/LA/LAw.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAw.ipl",
+      "size": 15105
+    },
+    {
+      "name": "LAw2.ide",
+      "path": "data/maps/LA/LAw2.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAw2.ide",
+      "size": 11060
+    },
+    {
+      "name": "LAw2.ipl",
+      "path": "data/maps/LA/LAw2.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAw2.ipl",
+      "size": 18232
+    },
+    {
+      "name": "LaWn.ide",
+      "path": "data/maps/LA/LaWn.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LaWn.ide",
+      "size": 13092
+    },
+    {
+      "name": "LaWn.ipl",
+      "path": "data/maps/LA/LaWn.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LaWn.ipl",
+      "size": 24330
+    },
+    {
+      "name": "LAxref.ide",
+      "path": "data/maps/LA/LAxref.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__LA__LAxref.ide",
+      "size": 10477
+    },
+    {
+      "name": "leveldes.ide",
+      "path": "data/maps/leveldes/leveldes.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__leveldes__leveldes.ide",
+      "size": 360
+    },
+    {
+      "name": "leveldes.ipl",
+      "path": "data/maps/leveldes/leveldes.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__leveldes__leveldes.ipl",
+      "size": 165
+    },
+    {
+      "name": "levelmap.ide",
+      "path": "data/maps/leveldes/levelmap.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__leveldes__levelmap.ide",
+      "size": 3194
+    },
+    {
+      "name": "levelmap.ipl",
+      "path": "data/maps/leveldes/levelmap.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__leveldes__levelmap.ipl",
+      "size": 4675
+    },
+    {
+      "name": "levelxre.ide",
+      "path": "data/maps/leveldes/levelxre.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__leveldes__levelxre.ide",
+      "size": 9897
+    },
+    {
+      "name": "seabed.ide",
+      "path": "data/maps/leveldes/seabed.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__leveldes__seabed.ide",
+      "size": 12039
+    },
+    {
+      "name": "seabed.ipl",
+      "path": "data/maps/leveldes/seabed.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__leveldes__seabed.ipl",
+      "size": 23342
+    },
+    {
+      "name": "occlu.ipl",
+      "path": "data/maps/occlu.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__occlu.ipl",
+      "size": 1012
+    },
+    {
+      "name": "occluint.ipl",
+      "path": "data/maps/occluint.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__occluint.ipl",
+      "size": 2338
+    },
+    {
+      "name": "occluLA.ipl",
+      "path": "data/maps/occluLA.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__occluLA.ipl",
+      "size": 35956
+    },
+    {
+      "name": "occlusf.ipl",
+      "path": "data/maps/occlusf.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__occlusf.ipl",
+      "size": 16114
+    },
+    {
+      "name": "occluveg.ipl",
+      "path": "data/maps/occluveg.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__occluveg.ipl",
+      "size": 17944
+    },
+    {
+      "name": "paths.img",
+      "path": "data/maps/paths.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__paths.img",
+      "size": 135168
+    },
+    {
+      "name": "paths.ipl",
+      "path": "data/maps/paths.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__paths.ipl",
+      "size": 2658607
+    },
+    {
+      "name": "paths2.ipl",
+      "path": "data/maps/paths2.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__paths2.ipl",
+      "size": 2292241
+    },
+    {
+      "name": "paths3.ipl",
+      "path": "data/maps/paths3.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__paths3.ipl",
+      "size": 2428066
+    },
+    {
+      "name": "paths4.ipl",
+      "path": "data/maps/paths4.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__paths4.ipl",
+      "size": 253014
+    },
+    {
+      "name": "paths5.ipl",
+      "path": "data/maps/paths5.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__paths5.ipl",
+      "size": 457678
+    },
+    {
+      "name": "SFe.ide",
+      "path": "data/maps/SF/SFe.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFe.ide",
+      "size": 16224
+    },
+    {
+      "name": "SFe.ipl",
+      "path": "data/maps/SF/SFe.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFe.ipl",
+      "size": 26707
+    },
+    {
+      "name": "SFn.ide",
+      "path": "data/maps/SF/SFn.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFn.ide",
+      "size": 11219
+    },
+    {
+      "name": "SFn.ipl",
+      "path": "data/maps/SF/SFn.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFn.ipl",
+      "size": 26201
+    },
+    {
+      "name": "SFs.ide",
+      "path": "data/maps/SF/SFs.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFs.ide",
+      "size": 18948
+    },
+    {
+      "name": "SFs.ipl",
+      "path": "data/maps/SF/SFs.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFs.ipl",
+      "size": 37969
+    },
+    {
+      "name": "SFSe.ide",
+      "path": "data/maps/SF/SFSe.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFSe.ide",
+      "size": 30227
+    },
+    {
+      "name": "SFSe.ipl",
+      "path": "data/maps/SF/SFSe.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFSe.ipl",
+      "size": 53359
+    },
+    {
+      "name": "SFw.ide",
+      "path": "data/maps/SF/SFw.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFw.ide",
+      "size": 16473
+    },
+    {
+      "name": "SFw.ipl",
+      "path": "data/maps/SF/SFw.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFw.ipl",
+      "size": 29247
+    },
+    {
+      "name": "SFxref.ide",
+      "path": "data/maps/SF/SFxref.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__SF__SFxref.ide",
+      "size": 4631
+    },
+    {
+      "name": "tunnels.ipl",
+      "path": "data/maps/tunnels.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__tunnels.ipl",
+      "size": 3230
+    },
+    {
+      "name": "txd.ide",
+      "path": "data/maps/txd.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__txd.ide",
+      "size": 323
+    },
+    {
+      "name": "vegasE.ide",
+      "path": "data/maps/vegas/vegasE.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__vegas__vegasE.ide",
+      "size": 35542
+    },
+    {
+      "name": "vegasE.ipl",
+      "path": "data/maps/vegas/vegasE.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__vegas__vegasE.ipl",
+      "size": 61084
+    },
+    {
+      "name": "VegasN.ide",
+      "path": "data/maps/vegas/VegasN.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__vegas__VegasN.ide",
+      "size": 23715
+    },
+    {
+      "name": "vegasN.ipl",
+      "path": "data/maps/vegas/vegasN.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__vegas__vegasN.ipl",
+      "size": 36651
+    },
+    {
+      "name": "VegasS.ide",
+      "path": "data/maps/vegas/VegasS.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__vegas__VegasS.ide",
+      "size": 18656
+    },
+    {
+      "name": "vegasS.ipl",
+      "path": "data/maps/vegas/vegasS.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__vegas__vegasS.ipl",
+      "size": 30343
+    },
+    {
+      "name": "VegasW.ide",
+      "path": "data/maps/vegas/VegasW.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__vegas__VegasW.ide",
+      "size": 25456
+    },
+    {
+      "name": "vegasW.ipl",
+      "path": "data/maps/vegas/vegasW.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__vegas__vegasW.ipl",
+      "size": 49867
+    },
+    {
+      "name": "vegaxref.ide",
+      "path": "data/maps/vegas/vegaxref.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__vegas__vegaxref.ide",
+      "size": 5751
+    },
+    {
+      "name": "vegaxref.ipl",
+      "path": "data/maps/vegas/vegaxref.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__vegas__vegaxref.ipl",
+      "size": 3661
+    },
+    {
+      "name": "veh_5Fmods.ide",
+      "path": "data/maps/veh_5Fmods/veh_5Fmods.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__veh_5Fmods__veh_5Fmods.ide",
+      "size": 7323
+    },
+    {
+      "name": "zima.IDE",
+      "path": "data/maps/zima.IDE",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__zima.IDE",
+      "size": 824
+    },
+    {
+      "name": "zima.IPL",
+      "path": "data/maps/zima.IPL",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__maps__zima.IPL",
+      "size": 52461
+    },
+    {
+      "name": "melee.dat",
+      "path": "data/melee.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__melee.dat",
+      "size": 6306
+    },
+    {
+      "name": "object.dat",
+      "path": "data/object.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__object.dat",
+      "size": 126118
+    },
+    {
+      "name": "carrec.img",
+      "path": "data/paths/carrec.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__paths__carrec.img",
+      "size": 2357248
+    },
+    {
+      "name": "ROADBLOX.DAT",
+      "path": "data/paths/ROADBLOX.DAT",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__paths__ROADBLOX.DAT",
+      "size": 1304
+    },
+    {
+      "name": "tracks.dat",
+      "path": "data/paths/tracks.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__paths__tracks.dat",
+      "size": 25474
+    },
+    {
+      "name": "tracks2.dat",
+      "path": "data/paths/tracks2.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__paths__tracks2.dat",
+      "size": 1892
+    },
+    {
+      "name": "tracks3.dat",
+      "path": "data/paths/tracks3.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__paths__tracks3.dat",
+      "size": 8328
+    },
+    {
+      "name": "tracks4.dat",
+      "path": "data/paths/tracks4.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__paths__tracks4.dat",
+      "size": 18347
+    },
+    {
+      "name": "trum.dat",
+      "path": "data/paths/trum.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__paths__trum.dat",
+      "size": 4114
+    },
+    {
+      "name": "ped.dat",
+      "path": "data/ped.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__ped.dat",
+      "size": 1276
+    },
+    {
+      "name": "pedgrp.dat",
+      "path": "data/pedgrp.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__pedgrp.dat",
+      "size": 5792
+    },
+    {
+      "name": "peds.ide",
+      "path": "data/peds.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__peds.ide",
+      "size": 33401
+    },
+    {
+      "name": "pedstats.dat",
+      "path": "data/pedstats.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__pedstats.dat",
+      "size": 3604
+    },
+    {
+      "name": "plants.dat",
+      "path": "data/plants.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__plants.dat",
+      "size": 9887
+    },
+    {
+      "name": "popcycle.dat",
+      "path": "data/popcycle.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__popcycle.dat",
+      "size": 127108
+    },
+    {
+      "name": "procobj.dat",
+      "path": "data/procobj.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__procobj.dat",
+      "size": 10019
+    },
+    {
+      "name": "mainv1.scm",
+      "path": "data/script/mainv1.scm",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__script__mainv1.scm",
+      "size": 18398
+    },
+    {
+      "name": "scriptv1.img",
+      "path": "data/script/scriptv1.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__script__scriptv1.img",
+      "size": 4096
+    },
+    {
+      "name": "shopping.dat",
+      "path": "data/shopping.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__shopping.dat",
+      "size": 46875
+    },
+    {
+      "name": "ShopUVs.dat",
+      "path": "data/ShopUVs.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__ShopUVs.dat",
+      "size": 30509
+    },
+    {
+      "name": "statdisp.dat",
+      "path": "data/statdisp.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__statdisp.dat",
+      "size": 7292
+    },
+    {
+      "name": "surface.dat",
+      "path": "data/surface.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__surface.dat",
+      "size": 576
+    },
+    {
+      "name": "surfaud.dat",
+      "path": "data/surfaud.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__surfaud.dat",
+      "size": 6530
+    },
+    {
+      "name": "surfinfo.dat",
+      "path": "data/surfinfo.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__surfinfo.dat",
+      "size": 28106
+    },
+    {
+      "name": "timecyc.dat",
+      "path": "data/timecyc.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__timecyc.dat",
+      "size": 39406
+    },
+    {
+      "name": "TouchDefaultPhone3x2.cfg",
+      "path": "data/TouchDefaultPhone3x2.cfg",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__TouchDefaultPhone3x2.cfg",
+      "size": 10912
+    },
+    {
+      "name": "TouchDefaultPhoneWidescreen.cfg",
+      "path": "data/TouchDefaultPhoneWidescreen.cfg",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__TouchDefaultPhoneWidescreen.cfg",
+      "size": 10924
+    },
+    {
+      "name": "TouchDefaultTablet4x3.cfg",
+      "path": "data/TouchDefaultTablet4x3.cfg",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__TouchDefaultTablet4x3.cfg",
+      "size": 10926
+    },
+    {
+      "name": "TouchDefaultTabletWidescreen.cfg",
+      "path": "data/TouchDefaultTabletWidescreen.cfg",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__TouchDefaultTabletWidescreen.cfg",
+      "size": 10923
+    },
+    {
+      "name": "txdcut.ide",
+      "path": "data/txdcut.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__txdcut.ide",
+      "size": 478
+    },
+    {
+      "name": "water.dat",
+      "path": "data/water.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__water.dat",
+      "size": 70099
+    },
+    {
+      "name": "water1.dat",
+      "path": "data/water1.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__water1.dat",
+      "size": 60063
+    },
+    {
+      "name": "weapon.dat",
+      "path": "data/weapon.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/data__weapon.dat",
+      "size": 11602
+    },
+    {
+      "name": "georgia.ttf",
+      "path": "fonts/georgia.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/fonts__georgia.ttf",
+      "size": 219712
+    },
+    {
+      "name": "gtaweap3.ttf",
+      "path": "fonts/gtaweap3.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/fonts__gtaweap3.ttf",
+      "size": 104004
+    },
+    {
+      "name": "impact.ttf",
+      "path": "fonts/impact.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/fonts__impact.ttf",
+      "size": 206784
+    },
+    {
+      "name": "palatino_5Flinotype.ttf",
+      "path": "fonts/palatino_5Flinotype.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/fonts__palatino_5Flinotype.ttf",
+      "size": 489884
+    },
+    {
+      "name": "quartz_5Fms.ttf",
+      "path": "fonts/quartz_5Fms.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/fonts__quartz_5Fms.ttf",
+      "size": 51032
+    },
+    {
+      "name": "segoe_5Fprint.ttf",
+      "path": "fonts/segoe_5Fprint.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/fonts__segoe_5Fprint.ttf",
+      "size": 172448
+    },
+    {
+      "name": "segoe_5Fscript.ttf",
+      "path": "fonts/segoe_5Fscript.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/fonts__segoe_5Fscript.ttf",
+      "size": 620204
+    },
+    {
+      "name": "tahoma.ttf",
+      "path": "fonts/tahoma.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/fonts__tahoma.ttf",
+      "size": 939280
+    },
+    {
+      "name": "webdings.ttf",
+      "path": "fonts/webdings.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/fonts__webdings.ttf",
+      "size": 120560
+    },
+    {
+      "name": "wingding.ttf",
+      "path": "fonts/wingding.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/fonts__wingding.ttf",
+      "size": 82180
+    },
+    {
+      "name": "GTASAMP10.b",
+      "path": "GTASAMP10.b",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/GTASAMP10.b",
+      "size": 130000
+    },
+    {
+      "name": "peds.col",
+      "path": "models/coll/peds.col",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/models__coll__peds.col",
+      "size": 21477
+    },
+    {
+      "name": "vehicles.col",
+      "path": "models/coll/vehicles.col",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/models__coll__vehicles.col",
+      "size": 1096
+    },
+    {
+      "name": "weapons.col",
+      "path": "models/coll/weapons.col",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/models__coll__weapons.col",
+      "size": 560
+    },
+    {
+      "name": "effects.fxp",
+      "path": "models/effects.fxp",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/models__effects.fxp",
+      "size": 616708
+    },
+    {
+      "name": "MINFO.BIN",
+      "path": "models/MINFO.BIN",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/models__MINFO.BIN",
+      "size": 41100
+    },
+    {
+      "name": "colorcycle.dat",
+      "path": "SAMP/colorcycle.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__colorcycle.dat",
+      "size": 15455
+    },
+    {
+      "name": "Arial.ttf",
+      "path": "SAMP/fonts/Arial.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__fonts__Arial.ttf",
+      "size": 367112
+    },
+    {
+      "name": "Arial_20Bold.ttf",
+      "path": "SAMP/fonts/Arial_20Bold.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__fonts__Arial_20Bold.ttf",
+      "size": 352224
+    },
+    {
+      "name": "GTAWEAPON3.ttf",
+      "path": "SAMP/fonts/GTAWEAPON3.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__fonts__GTAWEAPON3.ttf",
+      "size": 295448
+    },
+    {
+      "name": "Montserrat_20Bold.ttf",
+      "path": "SAMP/fonts/Montserrat_20Bold.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__fonts__Montserrat_20Bold.ttf",
+      "size": 262608
+    },
+    {
+      "name": "Montserrat_20ExtraBold.ttf",
+      "path": "SAMP/fonts/Montserrat_20ExtraBold.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__fonts__Montserrat_20ExtraBold.ttf",
+      "size": 263176
+    },
+    {
+      "name": "sampaux3.ttf",
+      "path": "SAMP/fonts/sampaux3.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__fonts__sampaux3.ttf",
+      "size": 11544
+    },
+    {
+      "name": "visby-round-cf-extra-bold.ttf",
+      "path": "SAMP/fonts/visby-round-cf-extra-bold.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__fonts__visby-round-cf-extra-bold.ttf",
+      "size": 77700
+    },
+    {
+      "name": "gta.dat",
+      "path": "SAMP/gta.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__gta.dat",
+      "size": 3789
+    },
+    {
+      "name": "handling.cfg",
+      "path": "SAMP/handling.cfg",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__handling.cfg",
+      "size": 64532
+    },
+    {
+      "name": "main.scm",
+      "path": "SAMP/main.scm",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__main.scm",
+      "size": 96997
+    },
+    {
+      "name": "main.txt",
+      "path": "SAMP/main.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__main.txt",
+      "size": 3690
+    },
+    {
+      "name": "outfit.dat",
+      "path": "SAMP/outfit.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__outfit.dat",
+      "size": 5113
+    },
+    {
+      "name": "peds.ide",
+      "path": "SAMP/peds.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__peds.ide",
+      "size": 36369
+    },
+    {
+      "name": "ru_5Ffont.ttf",
+      "path": "SAMP/plates/ru_5Ffont.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__plates__ru_5Ffont.ttf",
+      "size": 233076
+    },
+    {
+      "name": "ua_5Ffont.ttf",
+      "path": "SAMP/plates/ua_5Ffont.ttf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__plates__ua_5Ffont.ttf",
+      "size": 233176
+    },
+    {
+      "name": "ru.lc",
+      "path": "SAMP/ru.lc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__ru.lc",
+      "size": 465
+    },
+    {
+      "name": "SAMP.ide",
+      "path": "SAMP/SAMP.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__SAMP.ide",
+      "size": 89349
+    },
+    {
+      "name": "samp.txt",
+      "path": "SAMP/samp.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__samp.txt",
+      "size": 89182
+    },
+    {
+      "name": "sampn.dat",
+      "path": "SAMP/sampn.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__sampn.dat",
+      "size": 964
+    },
+    {
+      "name": "sampn.dff",
+      "path": "SAMP/sampn.dff",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__sampn.dff",
+      "size": 35413
+    },
+    {
+      "name": "script.img",
+      "path": "SAMP/script.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__script.img",
+      "size": 184320
+    },
+    {
+      "name": "skybox.json",
+      "path": "SAMP/skybox.json",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__skybox.json",
+      "size": 147
+    },
+    {
+      "name": "svlog.txt",
+      "path": "SAMP/svlog.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__svlog.txt",
+      "size": 515
+    },
+    {
+      "name": "timecyc.aaa",
+      "path": "SAMP/timecyc.aaa",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__timecyc.aaa",
+      "size": 38826
+    },
+    {
+      "name": "TIMECYC.dat",
+      "path": "SAMP/TIMECYC.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__TIMECYC.dat",
+      "size": 38974
+    },
+    {
+      "name": "timecycp.dat",
+      "path": "SAMP/timecycp.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__timecycp.dat",
+      "size": 40520
+    },
+    {
+      "name": "tracks2.dat",
+      "path": "SAMP/tracks2.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__tracks2.dat",
+      "size": 1
+    },
+    {
+      "name": "vehicleAudioSettings.cfg",
+      "path": "SAMP/vehicleAudioSettings.cfg",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__vehicleAudioSettings.cfg",
+      "size": 24777
+    },
+    {
+      "name": "vehicles.ide",
+      "path": "SAMP/vehicles.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__vehicles.ide",
+      "size": 21093
+    },
+    {
+      "name": "version.ini",
+      "path": "SAMP/version.ini",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__version.ini",
+      "size": 19
+    },
+    {
+      "name": "water.dat",
+      "path": "SAMP/water.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__water.dat",
+      "size": 162
+    },
+    {
+      "name": "weapon.dat",
+      "path": "SAMP/weapon.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/SAMP__weapon.dat",
+      "size": 11585
+    },
+    {
+      "name": "scache.txt",
+      "path": "scache.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/scache.txt",
+      "size": 3883
+    },
+    {
+      "name": "scache_5Fsmall.txt",
+      "path": "scache_5Fsmall.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/scache_5Fsmall.txt",
+      "size": 1010
+    },
+    {
+      "name": "scache_5Fsmall_5Flow.txt",
+      "path": "scache_5Fsmall_5Flow.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/scache_5Fsmall_5Flow.txt",
+      "size": 943
+    },
+    {
+      "name": "stream.ini",
+      "path": "stream.ini",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/stream.ini",
+      "size": 197
+    },
+    {
+      "name": "cars.img",
+      "path": "texdb/cars.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__cars.img",
+      "size": 165888
+    },
+    {
+      "name": "cutscene.img",
+      "path": "texdb/cutscene.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__cutscene.img",
+      "size": 16029696
+    },
+    {
+      "name": "cutscene.dxt.dat",
+      "path": "texdb/cutscene/cutscene.dxt.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__cutscene__cutscene.dxt.dat",
+      "size": 5731070
+    },
+    {
+      "name": "cutscene.dxt.tmb",
+      "path": "texdb/cutscene/cutscene.dxt.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__cutscene__cutscene.dxt.tmb",
+      "size": 19440
+    },
+    {
+      "name": "cutscene.dxt.toc",
+      "path": "texdb/cutscene/cutscene.dxt.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__cutscene__cutscene.dxt.toc",
+      "size": 1628
+    },
+    {
+      "name": "cutscene.txt",
+      "path": "texdb/cutscene/cutscene.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__cutscene__cutscene.txt",
+      "size": 24626
+    },
+    {
+      "name": "cutscene.unc.tmb",
+      "path": "texdb/cutscene/cutscene.unc.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__cutscene__cutscene.unc.tmb",
+      "size": 56304
+    },
+    {
+      "name": "gta3.img",
+      "path": "texdb/gta3.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta3.img",
+      "size": 283521024
+    },
+    {
+      "name": "gta3.dxt.dat",
+      "path": "texdb/gta3/gta3.dxt.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta3__gta3.dxt.dat",
+      "size": 185362914
+    },
+    {
+      "name": "gta3.dxt.tmb",
+      "path": "texdb/gta3/gta3.dxt.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta3__gta3.dxt.tmb",
+      "size": 525400
+    },
+    {
+      "name": "gta3.dxt.toc",
+      "path": "texdb/gta3/gta3.dxt.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta3__gta3.dxt.toc",
+      "size": 49784
+    },
+    {
+      "name": "gta3.txt",
+      "path": "texdb/gta3/gta3.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta3__gta3.txt",
+      "size": 792628
+    },
+    {
+      "name": "gta3.unc.dat",
+      "path": "texdb/gta3/gta3.unc.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta3__gta3.unc.dat",
+      "size": 43343318
+    },
+    {
+      "name": "gta3.unc.tmb",
+      "path": "texdb/gta3/gta3.unc.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta3__gta3.unc.tmb",
+      "size": 1457464
+    },
+    {
+      "name": "gta3.unc.toc",
+      "path": "texdb/gta3/gta3.unc.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta3__gta3.unc.toc",
+      "size": 27140
+    },
+    {
+      "name": "gtasa.dxt.dat",
+      "path": "texdb/gtasa/gtasa.dxt.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gtasa__gtasa.dxt.dat",
+      "size": 495532
+    },
+    {
+      "name": "gtasa.dxt.tmb",
+      "path": "texdb/gtasa/gtasa.dxt.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gtasa__gtasa.dxt.tmb",
+      "size": 3264
+    },
+    {
+      "name": "gtasa.dxt.toc",
+      "path": "texdb/gtasa/gtasa.dxt.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gtasa__gtasa.dxt.toc",
+      "size": 52
+    },
+    {
+      "name": "gtasa.txt",
+      "path": "texdb/gtasa/gtasa.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gtasa__gtasa.txt",
+      "size": 860
+    },
+    {
+      "name": "gtasa.unc.dat",
+      "path": "texdb/gtasa/gtasa.unc.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gtasa__gtasa.unc.dat",
+      "size": 495896
+    },
+    {
+      "name": "gtasa.unc.toc",
+      "path": "texdb/gtasa/gtasa.unc.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gtasa__gtasa.unc.toc",
+      "size": 52
+    },
+    {
+      "name": "gta_5Fint.img",
+      "path": "texdb/gta_5Fint.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta_5Fint.img",
+      "size": 44836864
+    },
+    {
+      "name": "gta_5Fint.dxt.dat",
+      "path": "texdb/gta_5Fint/gta_5Fint.dxt.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta_5Fint__gta_5Fint.dxt.dat",
+      "size": 48496978
+    },
+    {
+      "name": "gta_5Fint.dxt.tmb",
+      "path": "texdb/gta_5Fint/gta_5Fint.dxt.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta_5Fint__gta_5Fint.dxt.tmb",
+      "size": 125994
+    },
+    {
+      "name": "gta_5Fint.dxt.toc",
+      "path": "texdb/gta_5Fint/gta_5Fint.dxt.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta_5Fint__gta_5Fint.dxt.toc",
+      "size": 10168
+    },
+    {
+      "name": "gta_5Fint.txt",
+      "path": "texdb/gta_5Fint/gta_5Fint.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta_5Fint__gta_5Fint.txt",
+      "size": 159541
+    },
+    {
+      "name": "gta_5Fint.unc.tmb",
+      "path": "texdb/gta_5Fint/gta_5Fint.unc.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__gta_5Fint__gta_5Fint.unc.tmb",
+      "size": 352202
+    },
+    {
+      "name": "menu.dxt.dat",
+      "path": "texdb/menu/menu.dxt.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__menu__menu.dxt.dat",
+      "size": 7799478
+    },
+    {
+      "name": "menu.dxt.tmb",
+      "path": "texdb/menu/menu.dxt.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__menu__menu.dxt.tmb",
+      "size": 860
+    },
+    {
+      "name": "menu.dxt.toc",
+      "path": "texdb/menu/menu.dxt.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__menu__menu.dxt.toc",
+      "size": 176
+    },
+    {
+      "name": "menu.etc.dat",
+      "path": "texdb/menu/menu.etc.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__menu__menu.etc.dat",
+      "size": 10822324
+    },
+    {
+      "name": "menu.etc.toc",
+      "path": "texdb/menu/menu.etc.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__menu__menu.etc.toc",
+      "size": 176
+    },
+    {
+      "name": "menu.txt",
+      "path": "texdb/menu/menu.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__menu__menu.txt",
+      "size": 3342
+    },
+    {
+      "name": "mobile.dxt.dat",
+      "path": "texdb/mobile/mobile.dxt.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__mobile__mobile.dxt.dat",
+      "size": 8712314
+    },
+    {
+      "name": "mobile.dxt.tmb",
+      "path": "texdb/mobile/mobile.dxt.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__mobile__mobile.dxt.tmb",
+      "size": 3940
+    },
+    {
+      "name": "mobile.dxt.toc",
+      "path": "texdb/mobile/mobile.dxt.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__mobile__mobile.dxt.toc",
+      "size": 792
+    },
+    {
+      "name": "mobile.txt",
+      "path": "texdb/mobile/mobile.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__mobile__mobile.txt",
+      "size": 14502
+    },
+    {
+      "name": "mobile.unc.tmb",
+      "path": "texdb/mobile/mobile.unc.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__mobile__mobile.unc.tmb",
+      "size": 32164
+    },
+    {
+      "name": "player.img",
+      "path": "texdb/player.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__player.img",
+      "size": 16412672
+    },
+    {
+      "name": "playerhi.dxt.dat",
+      "path": "texdb/playerhi/playerhi.dxt.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__playerhi__playerhi.dxt.dat",
+      "size": 27658902
+    },
+    {
+      "name": "playerhi.dxt.tmb",
+      "path": "texdb/playerhi/playerhi.dxt.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__playerhi__playerhi.dxt.tmb",
+      "size": 6940
+    },
+    {
+      "name": "playerhi.dxt.toc",
+      "path": "texdb/playerhi/playerhi.dxt.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__playerhi__playerhi.dxt.toc",
+      "size": 1580
+    },
+    {
+      "name": "playerhi.txt",
+      "path": "texdb/playerhi/playerhi.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__playerhi__playerhi.txt",
+      "size": 28087
+    },
+    {
+      "name": "player.dxt.dat",
+      "path": "texdb/player/player.dxt.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__player__player.dxt.dat",
+      "size": 6569414
+    },
+    {
+      "name": "player.dxt.tmb",
+      "path": "texdb/player/player.dxt.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__player__player.dxt.tmb",
+      "size": 6940
+    },
+    {
+      "name": "player.dxt.toc",
+      "path": "texdb/player/player.dxt.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__player__player.dxt.toc",
+      "size": 1580
+    },
+    {
+      "name": "player.txt",
+      "path": "texdb/player/player.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__player__player.txt",
+      "size": 27810
+    },
+    {
+      "name": "SAMP.ide",
+      "path": "texdb/SAMP.ide",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__SAMP.ide",
+      "size": 89400
+    },
+    {
+      "name": "samp.img",
+      "path": "texdb/samp.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__samp.img",
+      "size": 36902912
+    },
+    {
+      "name": "SAMP.ipl",
+      "path": "texdb/SAMP.ipl",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__SAMP.ipl",
+      "size": 2291
+    },
+    {
+      "name": "SAMPCOL.img",
+      "path": "texdb/SAMPCOL.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__SAMPCOL.img",
+      "size": 4253696
+    },
+    {
+      "name": "samp.dxt.dat",
+      "path": "texdb/samp/samp.dxt.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__samp__samp.dxt.dat",
+      "size": 51188118
+    },
+    {
+      "name": "samp.dxt.tmb",
+      "path": "texdb/samp/samp.dxt.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__samp__samp.dxt.tmb",
+      "size": 28572
+    },
+    {
+      "name": "samp.dxt.toc",
+      "path": "texdb/samp/samp.dxt.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__samp__samp.dxt.toc",
+      "size": 6600
+    },
+    {
+      "name": "samp.txt",
+      "path": "texdb/samp/samp.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__samp__samp.txt",
+      "size": 95766
+    },
+    {
+      "name": "samp.unc.dat",
+      "path": "texdb/samp/samp.unc.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__samp__samp.unc.dat",
+      "size": 32994482
+    },
+    {
+      "name": "samp.unc.tmb",
+      "path": "texdb/samp/samp.unc.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__samp__samp.unc.tmb",
+      "size": 51612
+    },
+    {
+      "name": "samp.unc.toc",
+      "path": "texdb/samp/samp.unc.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__samp__samp.unc.toc",
+      "size": 6132
+    },
+    {
+      "name": "skins.img",
+      "path": "texdb/skins.img",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__skins.img",
+      "size": 8192
+    },
+    {
+      "name": "txd.360.dat",
+      "path": "texdb/txd/txd.360.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__txd__txd.360.dat",
+      "size": 7625578
+    },
+    {
+      "name": "txd.360.tmb",
+      "path": "texdb/txd/txd.360.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__txd__txd.360.tmb",
+      "size": 31028
+    },
+    {
+      "name": "txd.360.toc",
+      "path": "texdb/txd/txd.360.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__txd__txd.360.toc",
+      "size": 2376
+    },
+    {
+      "name": "txd.dxt.dat",
+      "path": "texdb/txd/txd.dxt.dat",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__txd__txd.dxt.dat",
+      "size": 7624782
+    },
+    {
+      "name": "txd.dxt.tmb",
+      "path": "texdb/txd/txd.dxt.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__txd__txd.dxt.tmb",
+      "size": 31208
+    },
+    {
+      "name": "txd.dxt.toc",
+      "path": "texdb/txd/txd.dxt.toc",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__txd__txd.dxt.toc",
+      "size": 2376
+    },
+    {
+      "name": "txd.txt",
+      "path": "texdb/txd/txd.txt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__txd__txd.txt",
+      "size": 43073
+    },
+    {
+      "name": "txd.txt.bak",
+      "path": "texdb/txd/txd.txt.bak",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__txd__txd.txt.bak",
+      "size": 114024
+    },
+    {
+      "name": "txd.txt_7E",
+      "path": "texdb/txd/txd.txt_7E",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__txd__txd.txt_7E",
+      "size": 56225
+    },
+    {
+      "name": "txd.unc.tmb",
+      "path": "texdb/txd/txd.unc.tmb",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/texdb__txd__txd.unc.tmb",
+      "size": 60392
+    },
+    {
+      "name": "JapaneseFont.met",
+      "path": "Textures/fonts/JapaneseFont.met",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Textures__fonts__JapaneseFont.met",
+      "size": 45171
+    },
+    {
+      "name": "RussianFont.met",
+      "path": "Textures/fonts/RussianFont.met",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Textures__fonts__RussianFont.met",
+      "size": 4279
+    },
+    {
+      "name": "RussianFont.png",
+      "path": "Textures/fonts/RussianFont.png",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Textures__fonts__RussianFont.png",
+      "size": 38743
+    },
+    {
+      "name": "american.gxt",
+      "path": "Text/american.gxt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Text__american.gxt",
+      "size": 1339082
+    },
+    {
+      "name": "french.gxt",
+      "path": "Text/french.gxt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Text__french.gxt",
+      "size": 1467502
+    },
+    {
+      "name": "german.gxt",
+      "path": "Text/german.gxt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Text__german.gxt",
+      "size": 1497042
+    },
+    {
+      "name": "italian.gxt",
+      "path": "Text/italian.gxt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Text__italian.gxt",
+      "size": 1370932
+    },
+    {
+      "name": "japanese.gxt",
+      "path": "Text/japanese.gxt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Text__japanese.gxt",
+      "size": 643330
+    },
+    {
+      "name": "russian.gxt",
+      "path": "Text/russian.gxt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Text__russian.gxt",
+      "size": 1421150
+    },
+    {
+      "name": "spanish.gxt",
+      "path": "Text/spanish.gxt",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v1/Text__spanish.gxt",
+      "size": 1386626
+    }
+  ]
+}
